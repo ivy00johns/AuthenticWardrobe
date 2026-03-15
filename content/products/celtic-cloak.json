@@ -1,0 +1,23 @@
+{
+  "slug": "celtic-cloak",
+  "name": "Celtic Cloak",
+  "price": 225,
+  "currency": "USD",
+  "category": "cloaks",
+  "description": "A stunning velvet cloak with Celtic knotwork along the edges. Full Kinsdale-style hood and satin lining. Available in a variety of colors with Silver, Copper, or Gold metallic thread embroidery.",
+  "shortDescription": "A stunning cloak featuring Celtic knotwork embroidery, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/celtic-cloak.jpg",
+      "alt": "Celtic Cloak - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": ["Gold", "Silver", "Copper"],
+    "crests": ["none", "eagle", "double-eagle", "griffon", "dragon", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

@@ -1,0 +1,165 @@
+---
+interface Props {
+  prefillSubject?: string;
+  prefillMessage?: string;
+}
+
+const { prefillSubject, prefillMessage } = Astro.props;
+---
+
+<form
+  id="contact-form"
+  action="https://formspree.io/f/placeholder"
+  method="POST"
+  class="max-w-2xl mx-auto space-y-6"
+  novalidate
+>
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+    <!-- Name -->
+    <div>
+      <label for="contact-name" class="block text-sm font-body font-medium text-text uppercase tracking-wider mb-2">
+        Name <span class="text-burgundy" aria-hidden="true">*</span>
+      </label>
+      <input
+        type="text"
+        id="contact-name"
+        name="name"
+        required
+        autocomplete="name"
+        class="w-full px-4 py-3 bg-white border border-charcoal/20 text-text font-body text-sm focus:border-gold focus:ring-2 focus:ring-gold/30 transition-colors duration-200 outline-none"
+        placeholder="Your full name"
+      />
+      <p class="form-error hidden mt-1 text-xs text-burgundy font-body" aria-live="polite">Please enter your name.</p>
+    </div>
+
+    <!-- Email -->
+    <div>
+      <label for="contact-email" class="block text-sm font-body font-medium text-text uppercase tracking-wider mb-2">
+        Email <span class="text-burgundy" aria-hidden="true">*</span>
+      </label>
+      <input
+        type="email"
+        id="contact-email"
+        name="email"
+        required
+        autocomplete="email"
+        class="w-full px-4 py-3 bg-white border border-charcoal/20 text-text font-body text-sm focus:border-gold focus:ring-2 focus:ring-gold/30 transition-colors duration-200 outline-none"
+        placeholder="you@example.com"
+      />
+      <p class="form-error hidden mt-1 text-xs text-burgundy font-body" aria-live="polite">Please enter a valid email address.</p>
+    </div>
+  </div>
+
+  <!-- Phone -->
+  <div>
+    <label for="contact-phone" class="block text-sm font-body font-medium text-text uppercase tracking-wider mb-2">
+      Phone <span class="text-text-light text-xs normal-case">(optional)</span>
+    </label>
+    <input
+      type="tel"
+      id="contact-phone"
+      name="phone"
+      autocomplete="tel"
+      class="w-full px-4 py-3 bg-white border border-charcoal/20 text-text font-body text-sm focus:border-gold focus:ring-2 focus:ring-gold/30 transition-colors duration-200 outline-none"
+      placeholder="(555) 123-4567"
+    />
+  </div>
+
+  <!-- Subject -->
+  <div>
+    <label for="contact-subject" class="block text-sm font-body font-medium text-text uppercase tracking-wider mb-2">
+      Subject <span class="text-burgundy" aria-hidden="true">*</span>
+    </label>
+    <select
+      id="contact-subject"
+      name="subject"
+      required
+      class="w-full px-4 py-3 bg-white border border-charcoal/20 text-text font-body text-sm focus:border-gold focus:ring-2 focus:ring-gold/30 transition-colors duration-200 outline-none appearance-none"
+    >
+      <option value="" disabled selected={!prefillSubject}>Select a subject...</option>
+      <option value="General Inquiry" selected={prefillSubject === "General Inquiry"}>General Inquiry</option>
+      <option value="Custom Order" selected={prefillSubject === "Custom Order"}>Custom Order</option>
+      <option value="Festival Information" selected={prefillSubject === "Festival Information"}>Festival Information</option>
+      <option value="Other" selected={prefillSubject === "Other"}>Other</option>
+    </select>
+    <p class="form-error hidden mt-1 text-xs text-burgundy font-body" aria-live="polite">Please select a subject.</p>
+  </div>
+
+  <!-- Message -->
+  <div>
+    <label for="contact-message" class="block text-sm font-body font-medium text-text uppercase tracking-wider mb-2">
+      Message <span class="text-burgundy" aria-hidden="true">*</span>
+    </label>
+    <textarea
+      id="contact-message"
+      name="message"
+      required
+      rows="6"
+      class="w-full px-4 py-3 bg-white border border-charcoal/20 text-text font-body text-sm focus:border-gold focus:ring-2 focus:ring-gold/30 transition-colors duration-200 outline-none resize-vertical"
+      placeholder="Tell us about your inquiry..."
+    >{prefillMessage || ""}</textarea>
+    <p class="form-error hidden mt-1 text-xs text-burgundy font-body" aria-live="polite">Please enter a message.</p>
+  </div>
+
+  <!-- Submit -->
+  <div class="text-center pt-2">
+    <button
+      type="submit"
+      class="btn-gold text-sm uppercase tracking-widest"
+    >
+      Send Message
+    </button>
+  </div>
+
+  <!-- Success message -->
+  <div id="form-success" class="hidden text-center py-8">
+    <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-gold/10 flex items-center justify-center">
+      <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+      </svg>
+    </div>
+    <p class="font-heading text-xl text-charcoal">Message Sent</p>
+    <p class="text-sm text-text-light mt-1">We'll respond within 1-2 business days.</p>
+  </div>
+</form>
+
+<script>
+  const form = document.getElementById("contact-form") as HTMLFormElement;
+
+  form?.addEventListener("submit", (e) => {
+    let valid = true;
+
+    // Reset errors
+    form.querySelectorAll(".form-error").forEach((el) => el.classList.add("hidden"));
+
+    // Validate required fields
+    const name = form.querySelector<HTMLInputElement>("#contact-name");
+    const email = form.querySelector<HTMLInputElement>("#contact-email");
+    const subject = form.querySelector<HTMLSelectElement>("#contact-subject");
+    const message = form.querySelector<HTMLTextAreaElement>("#contact-message");
+
+    if (!name?.value.trim()) {
+      name?.nextElementSibling?.classList.remove("hidden");
+      valid = false;
+    }
+
+    if (!email?.value.trim() || !email.value.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) {
+      email?.nextElementSibling?.classList.remove("hidden");
+      valid = false;
+    }
+
+    if (!subject?.value) {
+      subject?.nextElementSibling?.classList.remove("hidden");
+      valid = false;
+    }
+
+    if (!message?.value.trim()) {
+      message?.nextElementSibling?.classList.remove("hidden");
+      valid = false;
+    }
+
+    if (!valid) {
+      e.preventDefault();
+    }
+  });
+</script>

@@ -1,0 +1,18 @@
+{
+  "slug": "templar",
+  "name": "Templar",
+  "price": 450,
+  "currency": "USD",
+  "category": "medieval",
+  "description": "The Templars, the strongarm of the church, were primarily used during the Holy Wars to reclaim the Holy Land. In the first two Crusades, Templars wore white with a cross of red; in the third, white crosses on a field of red.\n\nOur version includes 5 pieces: cape, tunic, tabard, gloves, and belt. Add the real chainmail coif for a 6th piece.",
+  "shortDescription": "5-piece Crusader ensemble — cape, tunic, tabard, gloves, and belt. Chainmail coif available.",
+  "images": [{ "src": "/images/products/templar.jpg", "alt": "Templar - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["White", "Red", "Black", "Cream"],
+    "liningColors": ["White", "Red", "Cream"],
+    "embroideryColors": ["Red", "Gold", "Silver"],
+    "crests": ["none", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

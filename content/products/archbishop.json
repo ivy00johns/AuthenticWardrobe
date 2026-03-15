@@ -1,0 +1,23 @@
+{
+  "slug": "archbishop",
+  "name": "Archbishop of Canterbury",
+  "price": 550,
+  "currency": "USD",
+  "category": "medieval",
+  "description": "Perhaps the most famous clerical title next to Pope. His duties included the coronation of the King of England. The 4-piece outfit includes the mantle, cassock, cloak and hat. The Miter is available for slightly more.",
+  "shortDescription": "Ecclesiastical robes with fine detailing, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/archbishop.jpg",
+      "alt": "Archbishop of Canterbury - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": ["Gold", "Silver", "Black", "Burgundy", "Royal Blue", "Forest Green"],
+    "crests": ["none", "eagle", "double-eagle", "griffon", "dragon", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

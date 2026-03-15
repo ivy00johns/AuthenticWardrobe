@@ -1,0 +1,31 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import SectionHeading from "@components/SectionHeading.astro";
+import ProductGrid from "@components/ProductGrid.astro";
+
+import { getProducts } from "@lib/data";
+
+const allProducts = await getProducts();
+---
+
+<BaseLayout title="The Collection" description="Browse our handcrafted historical garments — medieval, Renaissance, musketeer, and fantasy clothing made in the USA.">
+  <!-- Page Header -->
+  <section class="py-16 md:py-24 bg-charcoal">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl text-cream font-bold">
+        The Collection
+      </h1>
+      <p class="mt-4 text-cream/60 font-body text-lg max-w-xl mx-auto">
+        Every garment handcrafted with 30 years of mastery
+      </p>
+      <div class="ornamental-divider mt-6 max-w-xs mx-auto">
+        <span class="ornamental-divider-diamond" aria-hidden="true"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <ProductGrid products={allProducts} showFilters={true} />
+  </section>
+</BaseLayout>

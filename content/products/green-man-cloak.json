@@ -1,0 +1,23 @@
+{
+  "slug": "green-man-cloak",
+  "name": "Green Man Cloak",
+  "price": 235,
+  "currency": "USD",
+  "category": "cloaks",
+  "description": "A stunning velvet cloak with the Green Man — the ancient Celtic symbol of fertility — embroidered in knotted vines along the edges. Full Kinsdale-style hood and satin lining. Available in a variety of colors with silver or gold metallic thread.",
+  "shortDescription": "A cloak featuring the Green Man motif embroidery, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/green-man-cloak.jpg",
+      "alt": "Green Man Cloak - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": ["Gold", "Silver"],
+    "crests": ["none", "eagle", "double-eagle", "griffon", "dragon", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

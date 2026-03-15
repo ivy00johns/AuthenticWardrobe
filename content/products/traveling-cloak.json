@@ -1,0 +1,23 @@
+{
+  "slug": "traveling-cloak",
+  "name": "Traveling Cloak",
+  "price": 185,
+  "currency": "USD",
+  "category": "cloaks",
+  "description": "The Traveling Cloak has panels that overlap to keep out the night chill or rain. When sunny, the front panel sweeps dramatically over the shoulder. Held with a Celtic brooch you never have to unfasten — a hidden button at the neck allows easy access. Available with your choice of exterior and lining color.",
+  "shortDescription": "A durable road-ready cloak with deep hood, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/traveling-cloak.jpg",
+      "alt": "Traveling Cloak - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": ["Gold", "Silver", "Black", "Burgundy", "Royal Blue", "Forest Green"],
+    "crests": ["none", "eagle", "double-eagle", "griffon", "dragon", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

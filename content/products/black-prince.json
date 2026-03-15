@@ -1,0 +1,23 @@
+{
+  "slug": "black-prince",
+  "name": "Black Prince",
+  "price": 650,
+  "currency": "USD",
+  "category": "complete-outfits",
+  "description": "This outfit oozes intimidation. Black with silver studwork along the double sleeves and tabard. Comes with leather ring belt and plain front. For embroidered fronts, add $100. This is one of our most versatile outfits with many different looks depending on accessories and extras — you are limited only by your imagination.",
+  "shortDescription": "Our flagship complete Black Prince ensemble, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/black-prince.jpg",
+      "alt": "Black Prince - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": ["Gold", "Silver", "Black", "Burgundy", "Royal Blue", "Forest Green"],
+    "crests": ["none", "eagle", "double-eagle", "griffon", "dragon", "heraldry", "custom-heraldry"]
+  },
+  "featured": true,
+  "inStock": true
+}

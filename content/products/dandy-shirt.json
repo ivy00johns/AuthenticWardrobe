@@ -1,0 +1,23 @@
+{
+  "slug": "dandy-shirt",
+  "name": "Dandy Shirt",
+  "price": 110,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "Body style is similar to our standard Poet shirt with exceptions being the large lacy collar and matching French cuffs. This shirt is perfect for the Cavalier whether in the saddle, on the field, or with the ladies.",
+  "shortDescription": "An ornate shirt with lace cuffs and collar, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/dandy-shirt.jpg",
+      "alt": "Dandy Shirt - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": [],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

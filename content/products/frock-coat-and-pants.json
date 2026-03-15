@@ -1,0 +1,18 @@
+{
+  "slug": "frock-coat-and-pants",
+  "name": "Frock Coat & Pants",
+  "price": 485,
+  "currency": "USD",
+  "category": "pirate",
+  "description": "Truly some of our most glorious items. No Pirate worth his salt should ever be without a coat of this caliber. If ever it was obvious who the captain is, it would be the man dressed in one of these.\n\nStyle 1 features cornered French-style cuffs with full-length sleeves, a lowered welt pocket with flip, and button-hole detail down both fronts and back vent. Style 2 differs with 3/4-length sleeves, rounded French cuffs, upright welt pockets with detailing, and right shoulder tuft. Both are expertly tailored with suit-fronts, shoulder pads, and full lining. Each coat is individually made and may vary slightly. Pants are black twill knickers.",
+  "shortDescription": "Captain's frock coat in two styles, tailored with suit-fronts and shoulder pads. Includes black twill pants.",
+  "images": [{ "src": "/images/products/frock-coat-and-pants.jpg", "alt": "Frock Coat & Pants - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Dark Red", "Burgundy", "Dark Green"],
+    "liningColors": ["Black", "Cream", "Gold", "Red"],
+    "embroideryColors": ["Gold", "Silver"],
+    "crests": []
+  },
+  "featured": true,
+  "inStock": true
+}

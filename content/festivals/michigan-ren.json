@@ -1,0 +1,15 @@
+{
+  "slug": "michigan-ren",
+  "name": "Michigan Renaissance Festival",
+  "location": "Holly",
+  "state": "MI",
+  "startDate": "2024-08-17",
+  "endDate": "2024-09-29",
+  "description": "Authentic Wardrobe's home faire, the Michigan Renaissance Festival draws hundreds of thousands of visitors to its 17-acre village in Holly with jousting, performers, and artisan merchants from across the country.",
+  "coordinates": {
+    "lat": 42.7917,
+    "lng": -83.6277
+  },
+  "booth": "746",
+  "year": 2024
+}

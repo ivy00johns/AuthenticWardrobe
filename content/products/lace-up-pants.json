@@ -1,0 +1,23 @@
+{
+  "slug": "lace-up-pants",
+  "name": "Lace-up Pants",
+  "price": 120,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "The Lace-up Pants feature adjustable lacing along the sides for a custom fit that flatters every body type — a practical design element borrowed directly from historical garments. Crafted by hand in our Michigan workshop from sturdy twill, these trousers offer the perfect blend of period style and modern comfort. With our lifetime guarantee, you can wear them season after season knowing they are built to last.",
+  "shortDescription": "Adjustable lace-up side trousers, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/lace-up-pants.jpg",
+      "alt": "Lace-up Pants - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": [],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

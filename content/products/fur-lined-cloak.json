@@ -1,0 +1,18 @@
+{
+  "slug": "fur-lined-cloak",
+  "name": "Fur-Lined Cloak",
+  "price": 265,
+  "currency": "USD",
+  "category": "cloaks",
+  "description": "An oh-so soft velvet cloak with simulated arctic fox fur lining. Full Kinsdale-style hood with satin lining. Available in a variety of colors with linings to match either the fur or the velvet. Some furs may not be available at time of order.",
+  "shortDescription": "Luxurious velvet cloak with simulated arctic fox fur lining and Kinsdale hood.",
+  "images": [{ "src": "/images/products/fur-lined-cloak.jpg", "alt": "Fur-Lined Cloak - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Burgundy", "Forest Green", "Royal Blue", "Charcoal"],
+    "liningColors": ["White Fur", "Brown Fur", "Black", "Cream", "Burgundy"],
+    "embroideryColors": [],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

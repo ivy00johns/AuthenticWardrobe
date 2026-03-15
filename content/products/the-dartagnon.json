@@ -1,0 +1,18 @@
+{
+  "slug": "the-dartagnon",
+  "name": "The D'Artagnan",
+  "price": 195,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "This very sharp vest is lightweight and great for a wide range of time periods. Fully lined with a breast pocket. Looks good belted, sashed, unbuttoned, or draped over the chair of a lady's bedchamber.",
+  "shortDescription": "Lightweight, versatile vest — fully lined, with breast pocket. Great for any period.",
+  "images": [{ "src": "/images/products/the-dartagnon.jpg", "alt": "The D'Artagnan - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Burgundy", "Forest Green", "Brown", "Royal Blue"],
+    "liningColors": ["Cream", "Gold", "Silver", "Black"],
+    "embroideryColors": ["Gold", "Silver"],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

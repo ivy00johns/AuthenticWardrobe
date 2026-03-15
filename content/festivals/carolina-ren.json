@@ -1,0 +1,14 @@
+{
+  "slug": "carolina-ren",
+  "name": "Carolina Renaissance Festival",
+  "location": "Huntersville",
+  "state": "NC",
+  "startDate": "2024-10-04",
+  "endDate": "2024-11-28",
+  "description": "Just north of Charlotte, the Carolina Renaissance Festival is one of the largest in the Southeast, spanning 25 acres of themed village with eleven weekends of jousting, crafts, and world-class performances.",
+  "coordinates": {
+    "lat": 35.4107,
+    "lng": -80.8429
+  },
+  "year": 2024
+}

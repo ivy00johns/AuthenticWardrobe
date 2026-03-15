@@ -1,0 +1,179 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Hero from "@components/Hero.astro";
+import SectionHeading from "@components/SectionHeading.astro";
+---
+
+<BaseLayout title="Product Photography Guide" description="A comprehensive guide to photographing historical garments for the Authentic Wardrobe catalog.">
+  <Hero
+    title="Product Photography Guide"
+    subtitle="Capturing the beauty and detail of handcrafted historical garments"
+  />
+
+  <article class="py-20 md:py-28 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto">
+
+      <!-- Equipment -->
+      <section class="mb-16">
+        <SectionHeading title="Equipment" align="left" />
+        <div class="space-y-4 text-text font-body leading-relaxed">
+          <p>
+            You don't need professional-grade equipment to capture beautiful product images.
+            A modern smartphone with a good camera can produce excellent results. However, if
+            you have access to a DSLR or mirrorless camera, it will give you more control
+            over depth of field and exposure.
+          </p>
+          <ul class="list-disc list-inside space-y-2 ml-4 text-text-light">
+            <li>Camera: smartphone (iPhone 12+ / Pixel 6+) or DSLR with 50mm lens</li>
+            <li>Tripod or stable surface to eliminate camera shake</li>
+            <li>Remote shutter or timer to avoid vibration</li>
+            <li>White balance card (optional but helpful)</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Lighting -->
+      <section class="mb-16">
+        <SectionHeading title="Lighting" align="left" />
+        <div class="space-y-4 text-text font-body leading-relaxed">
+          <p>
+            Natural light is your best friend. Shoot near a large north-facing window for
+            soft, even illumination that reveals texture without harsh shadows. Avoid direct
+            sunlight, which creates blown-out highlights and dark shadows.
+          </p>
+          <ul class="list-disc list-inside space-y-2 ml-4 text-text-light">
+            <li>Shoot during overcast days or in open shade for the most even light</li>
+            <li>Use a white foam board as a reflector to fill shadows on the opposite side</li>
+            <li>If using artificial light, use soft boxes or diffused LED panels at 5000K-5500K</li>
+            <li>Avoid mixing light sources (daylight + tungsten) to prevent color casts</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Backgrounds -->
+      <section class="mb-16">
+        <SectionHeading title="Backgrounds" align="left" />
+        <div class="space-y-4 text-text font-body leading-relaxed">
+          <p>
+            The background should complement the garment without competing for attention.
+            Simple, textured backgrounds work best for historical clothing.
+          </p>
+          <ul class="list-disc list-inside space-y-2 ml-4 text-text-light">
+            <li>Neutral tones: cream linen, aged wood, stone surfaces</li>
+            <li>Dark backgrounds (charcoal, dark wood) for lighter garments</li>
+            <li>Light backgrounds (cream, natural linen) for darker garments</li>
+            <li>Avoid busy patterns that compete with fabric textures and embroidery</li>
+            <li>A simple wooden hanger or dress form adds context without clutter</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Angles -->
+      <section class="mb-16">
+        <SectionHeading title="Angles & Composition" align="left" />
+        <div class="space-y-4 text-text font-body leading-relaxed">
+          <p>
+            Capture each garment from multiple angles to give customers a complete picture.
+            Plan your shots before you begin to ensure consistency across the catalog.
+          </p>
+          <ul class="list-disc list-inside space-y-2 ml-4 text-text-light">
+            <li><strong>Full front view:</strong> the primary catalog image, straight on, full garment visible</li>
+            <li><strong>Full back view:</strong> shows construction and any back details</li>
+            <li><strong>Three-quarter angle:</strong> conveys drape, volume, and silhouette</li>
+            <li><strong>Close-ups:</strong> embroidery, clasps, buttonholes, fabric texture</li>
+            <li><strong>Detail shots:</strong> lining, labels, interior construction</li>
+            <li>Maintain consistent framing and distance across all products</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Styling -->
+      <section class="mb-16">
+        <SectionHeading title="Styling Tips" align="left" />
+        <div class="space-y-4 text-text font-body leading-relaxed">
+          <p>
+            How you present the garment matters as much as the photograph itself. Take time to
+            prepare each piece before shooting.
+          </p>
+          <ul class="list-disc list-inside space-y-2 ml-4 text-text-light">
+            <li>Steam or press garments to remove wrinkles and creases</li>
+            <li>Use a lint roller to remove stray threads and fibers</li>
+            <li>Arrange folds and draping intentionally — show the garment's natural fall</li>
+            <li>For cloaks: photograph both open and clasped</li>
+            <li>For ensemble pieces: photograph individually and as a complete set</li>
+            <li>Use invisible pins or clips (from behind) to hold shape if needed</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Editing -->
+      <section class="mb-16">
+        <SectionHeading title="Editing Tips" align="left" />
+        <div class="space-y-4 text-text font-body leading-relaxed">
+          <p>
+            Post-processing should enhance your images without altering the garment's true appearance.
+            Customers rely on accurate color and detail representation.
+          </p>
+          <ul class="list-disc list-inside space-y-2 ml-4 text-text-light">
+            <li>Correct white balance to ensure accurate fabric colors</li>
+            <li>Adjust exposure if needed — avoid clipping highlights or losing shadow detail</li>
+            <li>Light sharpening to bring out fabric texture and embroidery detail</li>
+            <li>Do NOT over-saturate colors — keep them true to life</li>
+            <li>Remove dust spots or background distractions</li>
+            <li>Export at high resolution (minimum 2000px on the long edge) in sRGB color space</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Checklist -->
+      <section>
+        <SectionHeading title="Photography Checklist" align="left" />
+        <div class="bg-white border border-gold/20 p-8">
+          <ul class="space-y-3 text-text font-body">
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 flex-shrink-0 mt-0.5 border-2 border-gold/40 flex items-center justify-center" aria-hidden="true"></span>
+              <span>Garment steamed and lint-rolled</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 flex-shrink-0 mt-0.5 border-2 border-gold/40 flex items-center justify-center" aria-hidden="true"></span>
+              <span>Camera on tripod, area well-lit with diffused light</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 flex-shrink-0 mt-0.5 border-2 border-gold/40 flex items-center justify-center" aria-hidden="true"></span>
+              <span>Background clean and appropriate for garment color</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 flex-shrink-0 mt-0.5 border-2 border-gold/40 flex items-center justify-center" aria-hidden="true"></span>
+              <span>Full front view captured</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 flex-shrink-0 mt-0.5 border-2 border-gold/40 flex items-center justify-center" aria-hidden="true"></span>
+              <span>Full back view captured</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 flex-shrink-0 mt-0.5 border-2 border-gold/40 flex items-center justify-center" aria-hidden="true"></span>
+              <span>Three-quarter angle captured</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 flex-shrink-0 mt-0.5 border-2 border-gold/40 flex items-center justify-center" aria-hidden="true"></span>
+              <span>Close-up details: embroidery, clasps, texture</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 flex-shrink-0 mt-0.5 border-2 border-gold/40 flex items-center justify-center" aria-hidden="true"></span>
+              <span>Interior/lining detail shot</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 flex-shrink-0 mt-0.5 border-2 border-gold/40 flex items-center justify-center" aria-hidden="true"></span>
+              <span>White balance corrected in post</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 flex-shrink-0 mt-0.5 border-2 border-gold/40 flex items-center justify-center" aria-hidden="true"></span>
+              <span>Exported at 2000px+ in sRGB</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+  </article>
+</BaseLayout>

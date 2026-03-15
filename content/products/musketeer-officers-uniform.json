@@ -1,0 +1,18 @@
+{
+  "slug": "musketeer-officers-uniform",
+  "name": "Musketeer Officer's Uniform",
+  "price": 575,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "When Louis XIV became King of France, he wanted to improve and update his Musketeers' dress in keeping with the fashions of the times. Officers wore frock coats to denote rank: Lieutenants in blue with red cuff and lining, Captains in all blue — both trimmed in silver. Another unique feature was the triple-vented back, the style of gentry frocks.\n\nThe full uniform includes the frock coat, matching vest and pants, and white shirt with cravat. Both coats are expertly tailored with suit fronts, shoulder pads, and functional pockets.",
+  "shortDescription": "Full Louis XIV Musketeer Officer's uniform — frock coat, vest, pants, and shirt with cravat.",
+  "images": [{ "src": "/images/products/musketeer-officers-uniform.jpg", "alt": "Musketeer Officer's Uniform - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Blue", "Black", "Navy"],
+    "liningColors": ["Red", "Cream", "Silver", "Gold"],
+    "embroideryColors": ["Silver", "Gold"],
+    "crests": ["none", "eagle", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

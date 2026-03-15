@@ -1,0 +1,80 @@
+---
+import type { Product } from "@lib/types";
+import { CATEGORY_DISPLAY_NAMES } from "@lib/types";
+import ProductCard from "./ProductCard.astro";
+
+interface Props {
+  products: Product[];
+  showFilters?: boolean;
+}
+
+const { products, showFilters = false } = Astro.props;
+
+// Collect unique categories from products
+const categories = [...new Set(products.map((p) => p.category))];
+---
+
+<div id="product-grid-wrapper">
+  {showFilters && categories.length > 1 && (
+    <nav class="mb-10 flex flex-wrap justify-center gap-3" aria-label="Filter by category">
+      <button
+        class="filter-btn active px-5 py-2 text-sm font-body font-medium uppercase tracking-wider border border-gold text-charcoal bg-gold transition-all duration-200"
+        data-category="all"
+      >
+        All
+      </button>
+      {categories.map((cat) => (
+        <button
+          class="filter-btn px-5 py-2 text-sm font-body font-medium uppercase tracking-wider border border-gold/40 text-text-light hover:border-gold hover:text-gold transition-all duration-200"
+          data-category={cat}
+        >
+          {CATEGORY_DISPLAY_NAMES[cat] || cat}
+        </button>
+      ))}
+    </nav>
+  )}
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8" id="product-grid">
+    {products.map((product) => (
+      <div class="product-item" data-category={product.category}>
+        <ProductCard product={product} />
+      </div>
+    ))}
+  </div>
+
+  {products.length === 0 && (
+    <p class="text-center text-text-light py-16 font-body text-lg">
+      No products found. Check back soon for our latest collection.
+    </p>
+  )}
+</div>
+
+{showFilters && (
+  <script>
+    const filterBtns = document.querySelectorAll<HTMLButtonElement>(".filter-btn");
+    const productItems = document.querySelectorAll<HTMLElement>(".product-item");
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const category = btn.dataset.category;
+
+        // Update active button
+        filterBtns.forEach((b) => {
+          b.classList.remove("active", "bg-gold", "text-charcoal", "border-gold");
+          b.classList.add("border-gold/40", "text-text-light");
+        });
+        btn.classList.add("active", "bg-gold", "text-charcoal", "border-gold");
+        btn.classList.remove("border-gold/40", "text-text-light");
+
+        // Filter products
+        productItems.forEach((item) => {
+          if (category === "all" || item.dataset.category === category) {
+            item.style.display = "";
+          } else {
+            item.style.display = "none";
+          }
+        });
+      });
+    });
+  </script>
+)}

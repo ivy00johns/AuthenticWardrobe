@@ -1,0 +1,18 @@
+{
+  "slug": "wizard-robes",
+  "name": "Wizard Robes",
+  "price": 395,
+  "currency": "USD",
+  "category": "fantasy",
+  "description": "Any Wizard would be proud to wear this set of robes. Done in the classic style to accommodate the manner of most every wizard's fashion sense, these robes are expertly crafted for cut, hang, and arm movement — which is, of course, important to spell casting.\n\nThe set features 3 pieces: the Hat, Robe, and Casting cloak.",
+  "shortDescription": "3-piece wizard set — hat, robe, and casting cloak. Expertly crafted for cut, hang, and arm movement.",
+  "images": [{ "src": "/images/products/wizard-robes.jpg", "alt": "Wizard Robes - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Purple", "Forest Green", "Burgundy", "Royal Blue", "Brown"],
+    "liningColors": ["Black", "Cream", "Gold", "Silver", "Purple"],
+    "embroideryColors": ["Gold", "Silver", "Purple"],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

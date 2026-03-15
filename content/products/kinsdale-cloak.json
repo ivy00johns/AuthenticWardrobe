@@ -1,0 +1,18 @@
+{
+  "slug": "kinsdale-cloak",
+  "name": "Kinsdale Cloak",
+  "price": 195,
+  "currency": "USD",
+  "category": "cloaks",
+  "description": "The Kinsdale is cut in the same elegant style as our Celtic Cloak — the signature full hood and sweeping lines — but without embroidery. If you love the silhouette and want a clean, unadorned look, the Kinsdale is for you. Available in a full range of colors.",
+  "shortDescription": "Clean, unembroidered version of the Celtic Cloak cut — same Kinsdale hood, pure elegance.",
+  "images": [{ "src": "/images/products/kinsdale-cloak.jpg", "alt": "Kinsdale Cloak - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": [],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

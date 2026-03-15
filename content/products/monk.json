@@ -1,0 +1,23 @@
+{
+  "slug": "monk",
+  "name": "Monk",
+  "price": 275,
+  "currency": "USD",
+  "category": "medieval",
+  "description": "Often referred to as the salt of the earth, the monk was the symbol of all that is humble and good in us. Our reproduction consists of the traditional four pieces: Robe, Scapular, Cowl, and Rope belt. Cowl is fully lined and robe is lined to waist.",
+  "shortDescription": "A complete monk's habit with cowl and rope belt, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/monk.jpg",
+      "alt": "Monk - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": ["Gold", "Silver", "Black", "Burgundy", "Royal Blue", "Forest Green"],
+    "crests": ["none", "eagle", "double-eagle", "griffon", "dragon", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

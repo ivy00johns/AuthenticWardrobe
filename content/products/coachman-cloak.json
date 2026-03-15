@@ -1,0 +1,23 @@
+{
+  "slug": "coachman-cloak",
+  "name": "Coachman's Cloak",
+  "price": 195,
+  "currency": "USD",
+  "category": "cloaks",
+  "description": "A classic example of late 18th century fashion. It sports a two-tier mantle, high standing collar, and optional satin trimming on tiers. Traditionally part of a footman's uniform — designed to dress servants in military style and create an air of respect. So versatile it soon gained favor with the higher social classes. Our version is made of 7oz twill and lined with satin.",
+  "shortDescription": "A shorter riding cloak with capelet, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/coachman-cloak.jpg",
+      "alt": "Coachman's Cloak - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": ["Gold", "Silver", "Black", "Burgundy", "Royal Blue", "Forest Green"],
+    "crests": ["none", "eagle", "double-eagle", "griffon", "dragon", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

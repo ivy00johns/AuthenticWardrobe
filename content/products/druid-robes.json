@@ -1,0 +1,18 @@
+{
+  "slug": "druid-robes",
+  "name": "The Druid",
+  "price": 425,
+  "currency": "USD",
+  "category": "fantasy",
+  "description": "The ancient Druidic orders have been with us for centuries, tending the forests, the animals, and the very balance of nature. It is our great pleasure to offer these robes worthy of such a kindred spirit.\n\nThe set includes: under robe, mantle-shouldered over robe, caster's cloak with Kinsdale hood, and sash. Note: the gray set uses multiple gray tones; all other color sets are monochromatic.",
+  "shortDescription": "4-piece druid set — under robe, over robe with mantle, Kinsdale caster's cloak, and sash.",
+  "images": [{ "src": "/images/products/druid-robes.jpg", "alt": "The Druid - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Gray Multi-Tone", "Brown", "Forest Green", "Black", "Cream", "Sage"],
+    "liningColors": ["Cream", "Brown", "Forest Green", "Black"],
+    "embroideryColors": ["Silver", "Gold", "Forest Green"],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

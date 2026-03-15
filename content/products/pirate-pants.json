@@ -1,0 +1,23 @@
+{
+  "slug": "pirate-pants",
+  "name": "Pirate Pants",
+  "price": 115,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "Our Pirate Pants feature the signature gathered ankles of Golden Age seafaring trousers, designed to be tucked into boots or worn loose for an authentic sailor's silhouette. Hand-sewn in our USA workshop from quality twill, these trousers combine historical accuracy with all-day wearability at the faire or on stage. Backed by our lifetime guarantee, they are the go-to choice for pirates, buccaneers, and seafaring adventurers of every stripe.",
+  "shortDescription": "Gathered-ankle sailor's trousers, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/pirate-pants.jpg",
+      "alt": "Pirate Pants - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": [],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

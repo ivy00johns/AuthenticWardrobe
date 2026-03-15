@@ -1,0 +1,43 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Hero from "@components/Hero.astro";
+import FestivalTimeline from "@components/FestivalTimeline.astro";
+import SectionHeading from "@components/SectionHeading.astro";
+
+import { getFestivals } from "@lib/data";
+
+const festivals = await getFestivals();
+---
+
+<BaseLayout title="Festival Schedule" description="Find Authentic Wardrobe at Renaissance faires across the country. See our festival schedule and meet master tailor William Weaver in person.">
+  <Hero
+    title="Find Us at the Faire"
+    subtitle="Meet the craftsman and see our garments in person at Renaissance festivals across the country"
+  />
+
+  <section class="py-20 md:py-28 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+    <SectionHeading
+      title="Festival Season"
+      subtitle="We travel the faire circuit from early spring through late fall"
+    />
+
+    <FestivalTimeline festivals={festivals} />
+  </section>
+
+  <!-- Contact CTA -->
+  <section class="py-16 md:py-24 bg-charcoal text-center">
+    <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-heading text-3xl text-cream font-semibold">
+        Want to Meet Us at a Festival?
+      </h2>
+      <p class="mt-4 text-cream/60 font-body">
+        Get in touch to schedule a fitting or reserve a custom piece for pickup at your local faire.
+      </p>
+      <div class="mt-8">
+        <a href="/custom-orders" class="btn-gold">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

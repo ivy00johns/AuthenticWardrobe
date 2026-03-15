@@ -1,0 +1,87 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Hero from "@components/Hero.astro";
+import BrandPromiseBar from "@components/BrandPromiseBar.astro";
+import SectionHeading from "@components/SectionHeading.astro";
+import ProductGrid from "@components/ProductGrid.astro";
+import FestivalTimeline from "@components/FestivalTimeline.astro";
+
+import { getFeaturedProducts, getFestivals } from "@lib/data";
+
+const featuredProducts = await getFeaturedProducts();
+const allFestivals = await getFestivals();
+const upcomingFestivals = allFestivals.slice(0, 3);
+---
+
+<BaseLayout title="Authentic Wardrobe">
+  <!-- Hero -->
+  <Hero
+    title="Authentic Wardrobe"
+    subtitle="Handcrafted Historical Clothing by Master Tailor William Weaver"
+    ctaText="Explore Our Collection"
+    ctaLink="/shop"
+  />
+
+  <!-- Brand Promise Bar -->
+  <BrandPromiseBar />
+
+  <!-- Featured Collection -->
+  <section class="py-20 md:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <SectionHeading
+      title="Featured Collection"
+      subtitle="Each piece is a testament to 30 years of dedicated craftsmanship"
+    />
+    <ProductGrid products={featuredProducts} />
+  </section>
+
+  <!-- Festival Section -->
+  <section class="py-20 md:py-28 bg-charcoal">
+    <div class="px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="font-heading text-3xl md:text-4xl text-cream font-semibold">
+          Find Us on the Faire Circuit
+        </h2>
+        <p class="mt-3 text-cream/60 font-body text-lg">
+          Meet the craftsman and see the garments in person
+        </p>
+        <div class="ornamental-divider mt-6 max-w-xs mx-auto">
+          <span class="ornamental-divider-diamond" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <FestivalTimeline festivals={upcomingFestivals} />
+
+      <div class="text-center mt-12">
+        <a href="/festivals" class="btn-outline-gold">
+          See Full Schedule
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview -->
+  <section class="py-20 md:py-28 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto text-center">
+      <SectionHeading title="The Art of Historical Tailoring" />
+
+      <div class="mt-8 max-w-2xl mx-auto">
+        <p class="text-lg text-text leading-relaxed font-body">
+          For over 30 years, master tailor William Weaver has dedicated his life to the art of
+          historical garment construction. Every piece that leaves his workshop is a faithful
+          tribute to the tailoring traditions of centuries past — constructed entirely by hand
+          using period-appropriate techniques and the finest materials available.
+        </p>
+        <p class="mt-6 text-text-light font-body">
+          From the Renaissance faires of the Midwest to workshops across the country,
+          William's work has clothed kings, musketeers, and adventurers alike.
+        </p>
+      </div>
+
+      <div class="mt-10">
+        <a href="/about" class="btn-gold">
+          Meet the Craftsman
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

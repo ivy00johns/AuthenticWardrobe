@@ -1,0 +1,15 @@
+{
+  "slug": "pittsburgh-ren",
+  "name": "Pittsburgh Renaissance Festival",
+  "location": "West Newton",
+  "state": "PA",
+  "startDate": "2024-08-24",
+  "endDate": "2024-09-29",
+  "description": "Set in the rolling hills of western Pennsylvania, the Pittsburgh Renaissance Festival offers six weekends of jousting, artisan crafts, live entertainment, and hearty fare in a charming woodland village setting.",
+  "coordinates": {
+    "lat": 40.2089,
+    "lng": -79.7667
+  },
+  "booth": "110",
+  "year": 2024
+}

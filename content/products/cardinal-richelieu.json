@@ -1,0 +1,23 @@
+{
+  "slug": "cardinal-richelieu",
+  "name": "Cardinal Richelieu",
+  "price": 600,
+  "currency": "USD",
+  "category": "medieval",
+  "description": "A reproduction of a Cardinal's robes from the 17th century. It consists of a cape, shoulder cape, cassock, and head piece, all made of red satin, a signet cross of office, and white shirt with laced collar. The garment is fully lined and includes the full covered button count.",
+  "shortDescription": "French Cardinal's vestments with lavish detailing, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/cardinal-richelieu.jpg",
+      "alt": "Cardinal Richelieu - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": ["Gold", "Silver", "Black", "Burgundy", "Royal Blue", "Forest Green"],
+    "crests": ["none", "eagle", "double-eagle", "griffon", "dragon", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

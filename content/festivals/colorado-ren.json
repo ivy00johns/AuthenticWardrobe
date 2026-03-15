@@ -1,0 +1,15 @@
+{
+  "slug": "colorado-ren",
+  "name": "Colorado Renaissance Faire",
+  "location": "Larkspur",
+  "state": "CO",
+  "startDate": "2024-06-06",
+  "endDate": "2024-08-01",
+  "description": "Nestled in the foothills south of Denver, the Colorado Renaissance Festival brings the Elizabethan era to life with over 200 artisan shops, armored jousting, and world-class entertainment across eight themed weekends.",
+  "coordinates": {
+    "lat": 39.2228,
+    "lng": -104.8863
+  },
+  "booth": "N/A",
+  "year": 2024
+}

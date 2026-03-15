@@ -1,0 +1,15 @@
+{
+  "slug": "bristol-ren",
+  "name": "Bristol Renaissance Faire",
+  "location": "Kenosha",
+  "state": "WI",
+  "startDate": "2024-07-06",
+  "endDate": "2024-09-01",
+  "description": "One of the premier Renaissance faires in the Midwest, Bristol transforms the Wisconsin-Illinois border into a vibrant 16th-century English village with award-winning entertainment, artisan marketplace, and themed weekends.",
+  "coordinates": {
+    "lat": 42.5293,
+    "lng": -88.0223
+  },
+  "booth": "526",
+  "year": 2024
+}

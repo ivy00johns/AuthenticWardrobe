@@ -1,0 +1,86 @@
+---
+import Navigation from "@components/Navigation.astro";
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = "Handcrafted historical clothing by master tailor William Weaver. Medieval, Renaissance, and fantasy garments made in the USA with a lifetime guarantee." } = Astro.props;
+const siteName = "Authentic Wardrobe";
+const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href={Astro.url.href} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <title>{fullTitle}</title>
+  </head>
+  <body class="min-h-screen flex flex-col font-body bg-cream text-text">
+    <Navigation />
+
+    <main id="main-content" class="flex-1 pt-20">
+      <slot />
+    </main>
+
+    <footer class="bg-charcoal text-cream/80">
+      <!-- Gold accent line -->
+      <div class="h-px bg-gold/40"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+          <!-- Brand -->
+          <div>
+            <h2 class="font-heading text-2xl text-gold mb-4">Authentic Wardrobe</h2>
+            <p class="text-sm leading-relaxed text-cream/60">
+              Master-crafted historical clothing, handmade in the USA with a lifetime guarantee.
+              Every stitch tells a story.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h3 class="font-heading text-lg text-gold mb-4">Explore</h3>
+            <ul class="space-y-2 text-sm" role="list">
+              <li><a href="/shop" class="hover:text-gold transition-colors duration-200">The Collection</a></li>
+              <li><a href="/festivals" class="hover:text-gold transition-colors duration-200">Festival Schedule</a></li>
+              <li><a href="/about" class="hover:text-gold transition-colors duration-200">About the Craftsman</a></li>
+              <li><a href="/custom-orders" class="hover:text-gold transition-colors duration-200">Custom Orders</a></li>
+              <li><a href="/guide" class="hover:text-gold transition-colors duration-200">Photography Guide</a></li>
+              <li><a href="/wholesale" class="hover:text-gold transition-colors duration-200">Wholesale</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h3 class="font-heading text-lg text-gold mb-4">Contact</h3>
+            <ul class="space-y-2 text-sm" role="list">
+              <li>
+                <a href="mailto:authenticwardrobeshop@gmail.com" class="hover:text-gold transition-colors duration-200">
+                  authenticwardrobeshop@gmail.com
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="mt-12 pt-8 border-t border-cream/10 text-center">
+          <p class="text-xs text-cream/40 font-heading tracking-widest uppercase">
+            Powered by craftsmanship since 1992
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "slug": "tuxedo-ren",
+  "name": "Tuxedo Renaissance Fair",
+  "location": "Tuxedo",
+  "state": "NY",
+  "startDate": "2024-09-07",
+  "endDate": "2024-10-06",
+  "description": "A beloved Northeast Renaissance fair set against the stunning backdrop of Sterling Forest in Tuxedo, New York. Visit Booth N/A for the full Authentic Wardrobe collection.",
+  "booth": "N/A",
+  "coordinates": { "lat": 41.1959, "lng": -74.1949 },
+  "year": 2024
+}

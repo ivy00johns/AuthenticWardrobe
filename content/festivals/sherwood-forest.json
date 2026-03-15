@@ -1,0 +1,15 @@
+{
+  "slug": "sherwood-forest",
+  "name": "Sherwood Forest Faire",
+  "location": "McDade",
+  "state": "TX",
+  "startDate": "2024-03-02",
+  "endDate": "2024-04-21",
+  "description": "One of the largest Renaissance faires in Texas, Sherwood Forest Faire transforms the piney woods outside Austin into a bustling medieval village with jousting, live music, and over 200 artisan shops.",
+  "coordinates": {
+    "lat": 30.2849,
+    "lng": -97.2067
+  },
+  "booth": "218",
+  "year": 2024
+}

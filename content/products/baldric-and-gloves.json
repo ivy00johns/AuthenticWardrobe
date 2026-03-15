@@ -1,0 +1,18 @@
+{
+  "slug": "baldric-and-gloves",
+  "name": "Baldric & Gloves",
+  "price": 145,
+  "currency": "USD",
+  "category": "pirate",
+  "description": "Although seemingly optional, the Baldric and Glove set is mandatory. Not only the perfect addition to any Pirate outfit, it is the signature of a high-ranking officer. A Captain would go nowhere without them — a Pirate without a baldric is like a ship without a mast.\n\nThese very ornate items add not only beauty but purpose: the baldric is fully functional with a leather frog that allows for a large range of sword sizes. Sword not included.",
+  "shortDescription": "Ornate leather baldric with sword frog and matching gloves. The mark of a captain. (Sword not included.)",
+  "images": [{ "src": "/images/products/baldric-and-gloves.jpg", "alt": "Baldric & Gloves - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Brown", "Burgundy", "Oxblood"],
+    "liningColors": [],
+    "embroideryColors": ["Gold", "Silver"],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "colonial-shirt",
+  "name": "Colonial Shirt",
+  "price": 95,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "This shirt would be worn by gentry from the mid 1650s through the 1830s. It is the quintessential period shirt and looks good with a wide variety of frock coats — from military uniforms of the period to suits worn by the Nobility. Shirt includes a built-in jabot and ruffled cuffs.",
+  "shortDescription": "A period-accurate linen shirt, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/colonial-shirt.jpg",
+      "alt": "Colonial Shirt - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": [],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

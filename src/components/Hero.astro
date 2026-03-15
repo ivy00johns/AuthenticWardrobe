@@ -1,0 +1,73 @@
+---
+interface Props {
+  title: string;
+  subtitle?: string;
+  ctaText?: string;
+  ctaLink?: string;
+  backgroundClass?: string;
+}
+
+const {
+  title,
+  subtitle,
+  ctaText,
+  ctaLink = "/shop",
+  backgroundClass = "bg-charcoal",
+} = Astro.props;
+---
+
+<section
+  class:list={[
+    "relative min-h-screen flex items-center justify-center overflow-hidden",
+    backgroundClass,
+  ]}
+  aria-label={title}
+>
+  <!-- Gradient overlay -->
+  <div class="absolute inset-0 bg-gradient-to-b from-charcoal/90 via-charcoal/60 to-charcoal/90 z-10"></div>
+
+  <!-- Decorative pattern overlay -->
+  <div class="absolute inset-0 opacity-5 z-10" style="background-image: radial-gradient(circle at 25% 25%, var(--color-gold) 1px, transparent 1px); background-size: 60px 60px;"></div>
+
+  <!-- Content -->
+  <div class="relative z-20 text-center px-4 sm:px-6 max-w-4xl mx-auto">
+    <!-- Ornamental top -->
+    <div class="flex items-center justify-center mb-8">
+      <div class="h-px w-16 bg-gold/60"></div>
+      <div class="w-2 h-2 rotate-45 bg-gold mx-4"></div>
+      <div class="h-px w-16 bg-gold/60"></div>
+    </div>
+
+    <h1 class="font-heading text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-cream tracking-wide leading-none">
+      {title}
+    </h1>
+
+    {subtitle && (
+      <p class="mt-6 text-lg sm:text-xl md:text-2xl text-cream/70 font-body font-light max-w-2xl mx-auto leading-relaxed">
+        {subtitle}
+      </p>
+    )}
+
+    {ctaText && (
+      <div class="mt-10">
+        <a href={ctaLink} class="btn-gold text-lg">
+          {ctaText}
+        </a>
+      </div>
+    )}
+
+    <!-- Ornamental bottom -->
+    <div class="flex items-center justify-center mt-12">
+      <div class="h-px w-12 bg-gold/40"></div>
+      <div class="w-1.5 h-1.5 rotate-45 bg-gold/60 mx-3"></div>
+      <div class="h-px w-12 bg-gold/40"></div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+    <svg class="w-6 h-6 text-gold/50" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 14l-7 7m0 0l-7-7" />
+    </svg>
+  </div>
+</section>

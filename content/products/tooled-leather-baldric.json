@@ -1,0 +1,18 @@
+{
+  "slug": "tooled-leather-baldric",
+  "name": "Tooled Leather Baldric",
+  "price": 95,
+  "currency": "USD",
+  "category": "accessories",
+  "description": "Our latest addition to the fine items that only we carry. We searched long and hard to find buckle sets for our 2.25\" baldrics — they simply didn't exist anywhere. We finally concluded that if we wanted these buckle sets, we would have to make them ourselves. And so we did.\n\nThese matching buckle sets are of our own design and produced in-house. A 4-piece set includes the main buckle, 2 frog buckles, and a belt tip. Available in Black, Brown, or Oxblood leather. Buckle sets currently available in Silver only — antique bronze coming soon.",
+  "shortDescription": "2.25\" tooled leather baldric with custom in-house buckle set. Black, Brown, or Oxblood. Silver hardware.",
+  "images": [{ "src": "/images/products/tooled-leather-baldric.jpg", "alt": "Tooled Leather Baldric - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Brown", "Oxblood"],
+    "liningColors": [],
+    "embroideryColors": [],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

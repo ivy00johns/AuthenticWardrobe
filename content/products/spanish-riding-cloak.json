@@ -1,0 +1,18 @@
+{
+  "slug": "spanish-riding-cloak",
+  "name": "Spanish Riding Cloak",
+  "price": 245,
+  "currency": "USD",
+  "category": "cloaks",
+  "description": "Equestrians of old favored these cloaks for their superb design. Center front, arm, and back vents are all fully versatile in closure, with over 60 shank buttons in all — making this cloak not only warm but supremely comfortable in the saddle. Covered buttons are available for slightly more.",
+  "shortDescription": "Classic equestrian cloak with center, arm, and back vents. Over 60 shank buttons throughout.",
+  "images": [{ "src": "/images/products/spanish-riding-cloak.jpg", "alt": "Spanish Riding Cloak - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Silver"],
+    "embroideryColors": [],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

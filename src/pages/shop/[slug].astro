@@ -1,0 +1,118 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import BrandPromiseBar from "@components/BrandPromiseBar.astro";
+import CustomizationDisplay from "@components/CustomizationDisplay.astro";
+import ProductCard from "@components/ProductCard.astro";
+import SectionHeading from "@components/SectionHeading.astro";
+
+import { getProducts, getProductsByCategory } from "@lib/data";
+import { CATEGORY_DISPLAY_NAMES } from "@lib/types";
+import type { Product } from "@lib/types";
+
+export async function getStaticPaths() {
+  const products = await getProducts();
+  return products.map((product) => ({
+    params: { slug: product.slug },
+    props: { product },
+  }));
+}
+
+interface Props {
+  product: Product;
+}
+
+const { product } = Astro.props;
+
+const formattedPrice = new Intl.NumberFormat("en-US", {
+  style: "currency",
+  currency: "USD",
+}).format(product.price);
+
+// Related products: same category, excluding self, max 3
+const categoryProducts = await getProductsByCategory(product.category);
+const relatedProducts = categoryProducts
+  .filter((p) => p.slug !== product.slug)
+  .slice(0, 3);
+
+// Split description into paragraphs
+const descParagraphs = product.description.split("\n\n").filter(Boolean);
+---
+
+<BaseLayout title={product.name} description={product.shortDescription}>
+  <section class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+      <!-- Image -->
+      <div class="relative overflow-hidden bg-charcoal/5 aspect-[3/4]">
+        {product.images.length > 0 ? (
+          <img
+            src={product.images[0].src}
+            alt={product.images[0].alt}
+            class="w-full h-full object-cover"
+          />
+        ) : (
+          <div class="w-full h-full flex items-center justify-center text-text-light/40">
+            <svg class="w-24 h-24" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+        )}
+      </div>
+
+      <!-- Product Info -->
+      <div class="flex flex-col">
+        <!-- Category badge -->
+        <span class="self-start px-3 py-1 text-xs font-body font-medium uppercase tracking-wider border border-gold/60 text-gold mb-4">
+          {CATEGORY_DISPLAY_NAMES[product.category] || product.category}
+        </span>
+
+        <h1 class="font-heading text-4xl md:text-5xl text-charcoal font-bold leading-tight">
+          {product.name}
+        </h1>
+
+        <p class="mt-4 font-heading text-3xl text-gold font-semibold">
+          {formattedPrice}
+        </p>
+
+        <!-- Description -->
+        <div class="mt-6 space-y-4">
+          {descParagraphs.map((p) => (
+            <p class="text-text font-body leading-relaxed">{p}</p>
+          ))}
+        </div>
+
+        <!-- Divider -->
+        <div class="my-8 h-px bg-charcoal/10"></div>
+
+        <!-- Customization -->
+        <CustomizationDisplay customization={product.customization} />
+
+        <!-- CTA -->
+        <div class="mt-8">
+          <a
+            href={`/custom-orders?product=${encodeURIComponent(product.name)}`}
+            class="btn-gold text-center block sm:inline-block"
+          >
+            Inquire About This Piece
+          </a>
+        </div>
+
+        <!-- Compact Brand Promise -->
+        <div class="mt-10">
+          <BrandPromiseBar compact={true} />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Products -->
+  {relatedProducts.length > 0 && (
+    <section class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-charcoal/10">
+      <SectionHeading title="You May Also Like" />
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        {relatedProducts.map((rp) => (
+          <ProductCard product={rp} />
+        ))}
+      </div>
+    </section>
+  )}
+</BaseLayout>

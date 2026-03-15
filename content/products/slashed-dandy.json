@@ -1,0 +1,18 @@
+{
+  "slug": "slashed-dandy",
+  "name": "The Slashed Dandy",
+  "price": 450,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "The Slashed Dandy is a classic example of a mid 17th-century cavalier, most notably seen in portraits from the English Civil War. The high-waisted doublet and baggy pantaloons were highly fashionable in this period.\n\nThis outfit includes the slashed doublet, pantaloons, lacy Dutch-boy shirt, and capelet.",
+  "shortDescription": "4-piece mid-17th century cavalier — slashed doublet, pantaloons, lacy shirt, and capelet.",
+  "images": [{ "src": "/images/products/slashed-dandy.jpg", "alt": "The Slashed Dandy - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Burgundy", "Forest Green", "Brown", "Cream"],
+    "liningColors": ["Cream", "Gold", "Silver", "Burgundy"],
+    "embroideryColors": ["Gold", "Silver", "Black"],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

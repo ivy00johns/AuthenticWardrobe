@@ -1,0 +1,18 @@
+{
+  "slug": "dress-tunic",
+  "name": "Dress Tunic",
+  "price": 175,
+  "currency": "USD",
+  "category": "medieval",
+  "description": "A versatile dress tunic suited to nobles, warriors, and travelers across multiple periods. Cut in the classic style and built for both event wear and everyday faire use. Pairs well with any cloak or belt from our collection.",
+  "shortDescription": "Classic dress tunic — versatile across medieval through Renaissance periods.",
+  "images": [{ "src": "/images/products/dress-tunic.jpg", "alt": "Dress Tunic - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Charcoal", "Royal Blue"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy"],
+    "embroideryColors": ["Gold", "Silver", "Black"],
+    "crests": ["none", "eagle", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

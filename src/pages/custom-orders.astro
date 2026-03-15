@@ -1,0 +1,84 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Hero from "@components/Hero.astro";
+import SectionHeading from "@components/SectionHeading.astro";
+import ContactForm from "@components/ContactForm.astro";
+
+const url = new URL(Astro.request.url);
+const productParam = url.searchParams.get("product");
+const prefillSubject = productParam ? "Custom Order" : undefined;
+const prefillMessage = productParam ? `I'm interested in the ${productParam}. I'd like to discuss customization options.` : undefined;
+---
+
+<BaseLayout title="Custom Orders" description="Commission a bespoke historical garment from master tailor William Weaver. Custom fitting, materials, and design — handmade in the USA.">
+  <Hero
+    title="Commission a Bespoke Piece"
+    subtitle="Every great garment begins with a conversation"
+  />
+
+  <!-- Process Steps -->
+  <section class="py-20 md:py-28 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto">
+      <SectionHeading
+        title="The Process"
+        subtitle="From first conversation to finished garment"
+      />
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mt-16">
+        <!-- Step 1: Consult -->
+        <div class="text-center">
+          <div class="w-16 h-16 mx-auto mb-6 border-2 border-gold rounded-full flex items-center justify-center">
+            <span class="font-heading text-2xl text-gold font-bold">1</span>
+          </div>
+          <h3 class="font-heading text-xl text-charcoal font-semibold">Consult</h3>
+          <p class="mt-3 text-sm text-text-light font-body leading-relaxed">
+            Tell us about your vision. Whether you have a specific historical era in mind
+            or need guidance, we'll help you define the perfect piece. Consultations are
+            free and can happen by email, phone, or in person at a festival.
+          </p>
+        </div>
+
+        <!-- Step 2: Design -->
+        <div class="text-center">
+          <div class="w-16 h-16 mx-auto mb-6 border-2 border-gold rounded-full flex items-center justify-center">
+            <span class="font-heading text-2xl text-gold font-bold">2</span>
+          </div>
+          <h3 class="font-heading text-xl text-charcoal font-semibold">Design</h3>
+          <p class="mt-3 text-sm text-text-light font-body leading-relaxed">
+            We'll select materials, finalize measurements, and plan every detail — from
+            fabric color and weight to embroidery, crests, and closures. You'll approve
+            the design before any cutting begins.
+          </p>
+        </div>
+
+        <!-- Step 3: Craft -->
+        <div class="text-center">
+          <div class="w-16 h-16 mx-auto mb-6 border-2 border-gold rounded-full flex items-center justify-center">
+            <span class="font-heading text-2xl text-gold font-bold">3</span>
+          </div>
+          <h3 class="font-heading text-xl text-charcoal font-semibold">Craft</h3>
+          <p class="mt-3 text-sm text-text-light font-body leading-relaxed">
+            Your garment is constructed entirely by hand in our workshop. Typical lead
+            time is 4-8 weeks depending on complexity. You'll receive updates as work
+            progresses, and we'll ship or arrange festival pickup.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="py-16 md:py-24 bg-cream">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading
+        title="Start Your Commission"
+        subtitle="Fill out the form below and we'll get back to you within 1-2 business days"
+      />
+
+      <ContactForm
+        prefillSubject={prefillSubject}
+        prefillMessage={prefillMessage}
+      />
+    </div>
+  </section>
+</BaseLayout>

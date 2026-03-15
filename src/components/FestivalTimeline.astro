@@ -1,0 +1,47 @@
+---
+import type { Festival } from "@lib/types";
+import FestivalCard from "./FestivalCard.astro";
+
+interface Props {
+  festivals: Festival[];
+}
+
+const { festivals } = Astro.props;
+
+function formatDate(dateStr: string): string {
+  const date = new Date(dateStr + "T00:00:00");
+  return date.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+}
+---
+
+<div class="relative" aria-label="Festival timeline">
+  <!-- Timeline line (hidden on mobile, visible on md+) -->
+  <div class="hidden md:block absolute left-8 top-0 bottom-0 w-px bg-gold/30" aria-hidden="true"></div>
+
+  <div class="space-y-8 md:space-y-12">
+    {festivals.map((festival) => {
+      const startFormatted = formatDate(festival.startDate);
+      const endFormatted = formatDate(festival.endDate);
+
+      return (
+        <div class="relative md:pl-20">
+          {/* Diamond marker on timeline */}
+          <div class="hidden md:flex absolute left-6 top-6 w-4 h-4 items-center justify-center" aria-hidden="true">
+            <div class="w-3 h-3 rotate-45 bg-gold"></div>
+          </div>
+
+          {/* Date badge on mobile */}
+          <div class="md:hidden flex items-center gap-2 mb-2">
+            <div class="w-2 h-2 rotate-45 bg-gold" aria-hidden="true"></div>
+            <span class="text-sm font-body font-semibold text-gold uppercase tracking-wider">
+              {startFormatted} – {endFormatted}, {festival.year}
+            </span>
+          </div>
+
+          {/* Card */}
+          <FestivalCard festival={festival} />
+        </div>
+      );
+    })}
+  </div>
+</div>

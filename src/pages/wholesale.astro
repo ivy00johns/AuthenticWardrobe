@@ -1,0 +1,80 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Hero from "@components/Hero.astro";
+import SectionHeading from "@components/SectionHeading.astro";
+---
+
+<BaseLayout title="Wholesale" description="Wholesale pricing for retailers, theatre companies, and event organizers. Volume discounts on all Authentic Wardrobe handcrafted historical garments.">
+  <Hero
+    title="Wholesale Program"
+    subtitle="Volume pricing for retailers, theatre companies, and event organizers"
+  />
+
+  <article class="py-20 md:py-28 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto">
+
+      <section class="mb-16">
+        <SectionHeading title="What Is Wholesale?" align="left" />
+        <p class="text-text font-body leading-relaxed">
+          We define wholesale as: <em>"A discount granted to a customer or business which purchases, and pays for, no less than our minimum wholesale quantity of merchandise at one time."</em>
+        </p>
+        <p class="mt-4 text-text font-body leading-relaxed">
+          We offer two types of wholesale: bulk purchasing of new merchandise at quantity discounts, and liquidation pricing on imperfect items or discontinued lines.
+        </p>
+      </section>
+
+      <section class="mb-16">
+        <SectionHeading title="Pricing Tiers" align="left" />
+        <div class="overflow-x-auto">
+          <table class="w-full font-body text-sm border-collapse">
+            <thead>
+              <tr class="border-b-2 border-gold/40">
+                <th class="text-left py-3 pr-6 text-charcoal font-semibold">Item Price Range</th>
+                <th class="text-left py-3 pr-6 text-charcoal font-semibold">Minimum Quantity</th>
+                <th class="text-left py-3 text-charcoal font-semibold">Discount</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-charcoal/10">
+              <tr>
+                <td class="py-3 pr-6 text-text">Under $200</td>
+                <td class="py-3 pr-6 text-text">50+ identical units</td>
+                <td class="py-3 text-gold font-semibold">20% off</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-6 text-text">$300 – $500</td>
+                <td class="py-3 pr-6 text-text">15+ identical units</td>
+                <td class="py-3 text-gold font-semibold">20% off</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-6 text-text">$500 – $900</td>
+                <td class="py-3 pr-6 text-text">10+ identical units</td>
+                <td class="py-3 text-gold font-semibold">25% off</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-6 text-text">Over $900</td>
+                <td class="py-3 pr-6 text-text">5+ identical units</td>
+                <td class="py-3 text-gold font-semibold">25% off</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="mb-16">
+        <SectionHeading title="How to Order" align="left" />
+        <p class="text-text font-body leading-relaxed">
+          Contact us directly to discuss your needs. We'll confirm availability, pricing, and arrange payment before production begins. All wholesale orders are subject to standard lead times — custom and embroidered items may require additional production time.
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-4">
+          <a href="mailto:authenticwardrobeshop@gmail.com" class="btn-gold">
+            Email Us
+          </a>
+          <a href="/custom-orders" class="btn-outline-gold">
+            Custom Order Form
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </article>
+</BaseLayout>

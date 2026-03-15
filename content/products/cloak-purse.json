@@ -1,0 +1,18 @@
+{
+  "slug": "cloak-purse",
+  "name": "Cloak Purse",
+  "price": 55,
+  "currency": "USD",
+  "category": "accessories",
+  "description": "Matching purses for all our embroidered cloaks. As with those fine cloaks, these purses come in the same variety of colors with Silver, Copper, or Gold metallic thread to coordinate perfectly with your cloak.",
+  "shortDescription": "Embroidered matching purse for any of our cloaks. Silver, Copper, or Gold metallic thread.",
+  "images": [{ "src": "/images/products/cloak-purse.jpg", "alt": "Cloak Purse - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": [],
+    "embroideryColors": ["Silver", "Copper", "Gold"],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

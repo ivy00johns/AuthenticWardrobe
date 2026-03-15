@@ -1,0 +1,18 @@
+{
+  "slug": "king-henry-viii",
+  "name": "King Henry VIII",
+  "price": 550,
+  "currency": "USD",
+  "category": "historical",
+  "description": "It is said that King Henry VIII spent over 16,000 ducats a year on his wardrobe — over 5 million dollars by today's standards. Most of these garments, he wore only once.\n\nThis outfit puts all other 'Henry Costumes' to shame. Includes tunic, surcoat, and hat. Our Henry is the only version offered with exact replica trimming you can only get from us. Styling of Henry may vary as we are always improving our designs and workmanship.",
+  "shortDescription": "Tunic, surcoat, and hat with exact replica Tudor trimming — the only Henry costume of its kind.",
+  "images": [{ "src": "/images/products/king-henry-viii.jpg", "alt": "King Henry VIII - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Gold", "Red", "Black", "Cream", "Navy"],
+    "liningColors": ["Gold", "Red", "Cream", "Silver"],
+    "embroideryColors": ["Gold", "Silver", "Red"],
+    "crests": ["none", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

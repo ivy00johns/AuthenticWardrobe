@@ -1,0 +1,18 @@
+{
+  "slug": "louis-xiv-musketeer",
+  "name": "Louis XIV Musketeer",
+  "price": 325,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "After the death of Louis XIII, his son Louis XIV redesigned the uniform of his Musketeers. The hem was lengthened and wings and collar were added to include the fashionable features of the time. This tabard could be worn with either a Dandy collar shirt or a Jabot — the incoming fashion. This is the actual uniform worn by Musketeers during King Louis XIV's reign.",
+  "shortDescription": "The evolved Louis XIV-era Musketeer tabard with lengthened hem, wings, and collar.",
+  "images": [{ "src": "/images/products/louis-xiv-musketeer.jpg", "alt": "Louis XIV Musketeer - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Blue", "Black", "Red", "Navy", "Cream"],
+    "liningColors": ["Cream", "Gold", "Silver", "Red"],
+    "embroideryColors": ["Gold", "Silver"],
+    "crests": ["eagle", "double-eagle", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

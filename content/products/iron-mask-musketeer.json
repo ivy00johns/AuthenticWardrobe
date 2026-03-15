@@ -1,0 +1,18 @@
+{
+  "slug": "iron-mask-musketeer",
+  "name": "Man in the Iron Mask Musketeer",
+  "price": 295,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "This dashing outfit is sure to make the ladies swoon. Patterned after the uniform of a French Musketeer during the reign of King Louis XIV, this version features only two changes from the original: the color and front cross size. All other detail remains the same. Although blue is the traditional color for the French Musketeers, black makes for more striking contrasts.",
+  "shortDescription": "Louis XIV Musketeer uniform in dramatic black — all historical detail, maximum striking contrast.",
+  "images": [{ "src": "/images/products/iron-mask-musketeer.jpg", "alt": "Man in the Iron Mask Musketeer - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Blue", "Red", "Navy"],
+    "liningColors": ["Cream", "Gold", "Silver"],
+    "embroideryColors": ["Gold", "Silver", "Red"],
+    "crests": ["eagle", "double-eagle", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

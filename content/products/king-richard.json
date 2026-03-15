@@ -1,0 +1,18 @@
+{
+  "slug": "king-richard",
+  "name": "King Richard",
+  "price": 650,
+  "currency": "USD",
+  "category": "complete-outfits",
+  "description": "We guarantee that you will look good in the Richard. It cannot be helped. The four or seven piece ensemble is a complete, interchangeable outfit that commands respect and awe.\n\nThe full seven piece includes: Tunic, Mantle, Tabard with Crest, Cloak, Gauntlet gloves, Leather ring belt, and Pants. A $100 surcharge applies for any combination not standard.",
+  "shortDescription": "4 or 7-piece royal ensemble — tunic, mantle, tabard with crest, cloak, gauntlets, belt, and pants.",
+  "images": [{ "src": "/images/products/king-richard.jpg", "alt": "King Richard - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Red", "Blue", "Black", "Forest Green", "Burgundy", "Gold", "Navy", "Cream"],
+    "liningColors": ["Cream", "Gold", "Red", "Royal Blue"],
+    "embroideryColors": ["Gold", "Silver", "Red"],
+    "crests": ["eagle", "double-eagle", "griffon", "dragon", "heraldry", "custom-heraldry"]
+  },
+  "featured": true,
+  "inStock": true
+}

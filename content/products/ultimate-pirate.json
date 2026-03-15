@@ -1,0 +1,18 @@
+{
+  "slug": "ultimate-pirate",
+  "name": "The Ultimate Pirate",
+  "price": 1195,
+  "currency": "USD",
+  "category": "pirate",
+  "description": "The Ultimate Pirate is the whole Captain's package: coat, vest, pants, shirt, hat, baldric, gloves, and yes — even the wig. Separately this package would cost no less than $1,495, but if you're willing to look this good, you should be rewarded with a package discount.\n\nAvailable in two coat styles. Dress it dark for maximum menace or go rich red and gold for a captain who commands attention. Either way: the ladies will flock.",
+  "shortDescription": "The complete Captain's package — coat, vest, pants, shirt, hat, baldric, gloves, and wig. The full $1,495 look at a discount.",
+  "images": [{ "src": "/images/products/ultimate-pirate.jpg", "alt": "The Ultimate Pirate - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Dark Red", "Navy", "Burgundy", "Dark Green"],
+    "liningColors": ["Black", "Gold", "Red", "Cream"],
+    "embroideryColors": ["Gold", "Silver"],
+    "crests": []
+  },
+  "featured": true,
+  "inStock": true
+}

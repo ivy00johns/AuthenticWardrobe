@@ -1,0 +1,15 @@
+{
+  "slug": "kansas-city-ren",
+  "name": "Kansas City Renaissance Festival",
+  "location": "Bonner Springs",
+  "state": "KS",
+  "startDate": "2024-08-31",
+  "endDate": "2024-10-13",
+  "description": "The Kansas City Renaissance Festival is one of the largest in the heartland, featuring a 16-acre village with over 100 artisan booths, full-contact jousting, and themed weekends that run through the fall.",
+  "coordinates": {
+    "lat": 39.0347,
+    "lng": -94.8697
+  },
+  "booth": "217",
+  "year": 2024
+}

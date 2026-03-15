@@ -1,0 +1,140 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Hero from "@components/Hero.astro";
+import SectionHeading from "@components/SectionHeading.astro";
+import BrandPromiseBar from "@components/BrandPromiseBar.astro";
+---
+
+<BaseLayout title="About the Craftsman" description="Learn about master tailor William Weaver and over 30 years of handcrafting historical garments in the USA.">
+  <Hero
+    title="The Art of Historical Tailoring"
+    subtitle="Over 30 years of dedicated craftsmanship, one stitch at a time"
+  />
+
+  <!-- William's Story -->
+  <section class="py-20 md:py-28 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto">
+      <SectionHeading title="The Craftsman" align="left" />
+
+      <div class="prose prose-lg max-w-none space-y-6 text-text font-body leading-relaxed">
+        <p>
+          William Weaver discovered his passion for historical tailoring in 1992 at a small
+          Renaissance faire in the Midwest. What began as a fascination with the construction
+          techniques of centuries past quickly became a lifelong calling. Over the next three
+          decades, William studied under master tailors, pored over museum collections and
+          historical texts, and developed his own approach to faithful garment reproduction.
+        </p>
+        <p>
+          Every piece that leaves the Authentic Wardrobe workshop is constructed entirely by hand.
+          There are no shortcuts — no mass-produced components, no imported pre-made garments.
+          Each stitch follows the traditions of the era being represented, from the hand-worked
+          buttonholes of a Renaissance doublet to the hand-forged brass clasps on a medieval cloak.
+        </p>
+        <p>
+          William sources his materials with the same care he brings to construction. Wool comes
+          from heritage mills. Linen is selected for weight, drape, and durability. Trim and
+          brocade are chosen from specialist weavers who maintain traditional production methods.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workshop -->
+  <section class="py-16 md:py-24 bg-charcoal">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="font-heading text-3xl md:text-4xl text-cream font-semibold">
+          The Workshop
+        </h2>
+        <div class="ornamental-divider mt-6 max-w-xs mx-auto">
+          <span class="ornamental-divider-diamond" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <div class="space-y-6 text-cream/80 font-body leading-relaxed text-center">
+        <p>
+          Located in the heart of the American Midwest, the Authentic Wardrobe workshop
+          is where history comes alive. Rolls of fine wool, bolts of linen, and spools of
+          silk thread line the walls alongside patterns drafted from historical sources.
+        </p>
+        <p>
+          Every garment starts with careful measurements and a conversation about the
+          customer's needs — whether they're a first-time faire-goer or a seasoned reenactor.
+          The result is always the same: a garment that fits beautifully, lasts a lifetime,
+          and honors the craft traditions of centuries past.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lifetime Guarantee Callout -->
+  <section class="py-20 md:py-28 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto">
+      <div class="border-2 border-gold p-10 md:p-16 text-center">
+        <svg class="w-16 h-16 text-gold mx-auto mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+        </svg>
+
+        <h2 class="font-heading text-3xl md:text-4xl text-charcoal font-bold">
+          Lifetime Guarantee
+        </h2>
+
+        <div class="mt-4 h-px w-16 bg-gold mx-auto"></div>
+
+        <p class="mt-6 text-lg text-text font-body leading-relaxed max-w-2xl mx-auto">
+          Every Authentic Wardrobe garment carries a lifetime guarantee against defects in
+          materials and craftsmanship. If a seam gives way or a clasp fails under normal use,
+          William will repair it at no charge — for life. That's the confidence that comes from
+          30 years of building things right.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Values -->
+  <section class="py-16 md:py-24 bg-cream">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading title="Our Values" />
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mt-12">
+        <div class="text-center">
+          <div class="w-12 h-12 mx-auto mb-4 flex items-center justify-center">
+            <svg class="w-10 h-10 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 008 11a4 4 0 118 0c0 1.017-.07 2.019-.203 3m-2.118 6.844A21.88 21.88 0 0015.171 17m3.839 1.132c.645-2.266.99-4.659.99-7.132A8 8 0 008 4.07M3 15.364c.64-1.319 1-2.8 1-4.364 0-1.457.39-2.823 1.07-4" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-xl text-charcoal font-semibold">Authenticity</h3>
+          <p class="mt-2 text-sm text-text-light font-body">
+            Every garment is researched, patterned, and constructed to honor the historical original.
+          </p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-12 h-12 mx-auto mb-4 flex items-center justify-center">
+            <svg class="w-10 h-10 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-xl text-charcoal font-semibold">Craftsmanship</h3>
+          <p class="mt-2 text-sm text-text-light font-body">
+            Built entirely by hand using traditional techniques — never mass-produced or outsourced.
+          </p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-12 h-12 mx-auto mb-4 flex items-center justify-center">
+            <svg class="w-10 h-10 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-xl text-charcoal font-semibold">Durability</h3>
+          <p class="mt-2 text-sm text-text-light font-body">
+            Made to last a lifetime — and guaranteed to, with our no-questions-asked lifetime warranty.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <BrandPromiseBar />
+</BaseLayout>

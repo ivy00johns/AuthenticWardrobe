@@ -1,0 +1,18 @@
+{
+  "slug": "necromancer-robes",
+  "name": "The Necromancer",
+  "price": 475,
+  "currency": "USD",
+  "category": "fantasy",
+  "description": "From time to time, wizards dabble in the Darker than Dark Arts — this is the world of the Necromancer. Using forbidden magic to achieve his own ends, drawing upon spirits and the souls of the damned to do his bidding, these wizards are best left alone.\n\nWe are proud to offer this 3-piece outfit: a ring belt, the main layered robe with knotted embroidery at the hem, and a mantled cloak that is stunningly embroidered around its entire length — and, in a sense of irony, with an encrypted dark love poem. We will never divulge what it says, but you may guess all you like.",
+  "shortDescription": "3-piece necromancer set — layered robe with knotted embroidery, mantled cloak, and ring belt. The poem stays secret.",
+  "images": [{ "src": "/images/products/necromancer-robes.jpg", "alt": "The Necromancer - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Charcoal", "Dark Navy", "Deep Burgundy"],
+    "liningColors": ["Black", "Deep Red", "Purple"],
+    "embroideryColors": ["Silver", "Gold", "Dark Red"],
+    "crests": []
+  },
+  "featured": true,
+  "inStock": true
+}

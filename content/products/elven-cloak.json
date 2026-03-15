@@ -1,0 +1,23 @@
+{
+  "slug": "elven-cloak",
+  "name": "Elven Cloak",
+  "price": 250,
+  "currency": "USD",
+  "category": "cloaks",
+  "description": "Meant for the heroes of Elven lore, this enchanting velvet cloak was meticulously embroidered with hand-spun gold or silver thread. An ancient leaf and vine work pattern adorns the edges and the large pipe-style hood. Legend states it was awarded to those who displayed all the Elven virtues during an act of great heroism — later becoming a symbol of betrothal. Available in a variety of colors with silver or gold metallic thread.",
+  "shortDescription": "An ethereal woodland-inspired cloak with leaf clasps, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/elven-cloak.jpg",
+      "alt": "Elven Cloak - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": ["Gold", "Silver"],
+    "crests": ["none", "eagle", "double-eagle", "griffon", "dragon", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

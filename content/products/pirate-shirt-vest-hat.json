@@ -1,0 +1,18 @@
+{
+  "slug": "pirate-shirt-vest-hat",
+  "name": "Pirate Shirt, Vest & Hat",
+  "price": 225,
+  "currency": "USD",
+  "category": "pirate",
+  "description": "The shirt comes in standard white with lacy cuffs and attached cravat. The hat comes standard black and is trimmed to match your vest choice. The vest comes in two styles with your choice of gold or silver accents. Fits most chest sizes in the 40s range, and sports a half back — ideal for wear with a vented frock.",
+  "shortDescription": "White lace-cuff shirt with cravat, two-style vest with gold or silver accents, and matching trimmed hat.",
+  "images": [{ "src": "/images/products/pirate-shirt-vest-hat.jpg", "alt": "Pirate Shirt, Vest & Hat - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Burgundy", "Dark Red", "Dark Green"],
+    "liningColors": ["Gold", "Silver", "Cream"],
+    "embroideryColors": ["Gold", "Silver"],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

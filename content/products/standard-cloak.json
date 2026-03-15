@@ -1,0 +1,23 @@
+{
+  "slug": "standard-cloak",
+  "name": "Standard Cloak",
+  "price": 175,
+  "currency": "USD",
+  "category": "cloaks",
+  "description": "The Standard Cloak clasps at the neck with loop and button closure. Comes with black exterior and your choice of lining color. A timeless, versatile piece that works across eras from medieval through the Age of Sail. Handmade in the USA with a lifetime guarantee.",
+  "shortDescription": "A versatile everyday cloak in heavy twill, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/standard-cloak.jpg",
+      "alt": "Standard Cloak - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": ["Gold", "Silver", "Black", "Burgundy", "Royal Blue", "Forest Green"],
+    "crests": ["none", "eagle", "double-eagle", "griffon", "dragon", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

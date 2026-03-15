@@ -1,0 +1,18 @@
+{
+  "slug": "sir-francis-drake",
+  "name": "Sir Francis Drake",
+  "price": 595,
+  "currency": "USD",
+  "category": "historical",
+  "description": "Sir Francis Drake was the inspiration for this sharp doublet with optional fencing capelet. All custom embroidery is used in trimming the collar, dags, wings, and fencing cape — an exact replica of trim from an actual Elizabethan outfit. This trim takes 14 hours of machine time per set to produce and contains almost 1,000,000 stitches.\n\nThe doublet features a pant plaquet for attaching trousers via ribbon ties, fully functional buttons down center front, at the forearm and cuff, and is tailored with interfacing and suit-front construction. Due to the fitted nature of this doublet, three sizes are offered.",
+  "shortDescription": "Elizabethan doublet with ~1,000,000-stitch replica embroidery trim. Optional fencing capelet. Three fitted sizes.",
+  "images": [{ "src": "/images/products/sir-francis-drake.jpg", "alt": "Sir Francis Drake - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Burgundy", "Forest Green", "Brown"],
+    "liningColors": ["Cream", "Gold", "Silver", "Burgundy"],
+    "embroideryColors": ["Gold", "Silver"],
+    "crests": []
+  },
+  "featured": true,
+  "inStock": true
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "yuletide-village",
+  "name": "Yuletide Village",
+  "location": "Holly",
+  "state": "MI",
+  "startDate": "2024-11-29",
+  "endDate": "2024-12-21",
+  "description": "A holiday season tradition at the Michigan Renaissance Festival grounds, Yuletide Village transforms the faire site into a magical winter marketplace with carolers, hot cider, artisan gifts, and a medieval Christmas atmosphere.",
+  "coordinates": {
+    "lat": 42.7917,
+    "lng": -83.6277
+  },
+  "year": 2024
+}

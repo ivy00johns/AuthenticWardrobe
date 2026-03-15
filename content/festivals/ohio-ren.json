@@ -1,0 +1,15 @@
+{
+  "slug": "ohio-ren",
+  "name": "Ohio Renaissance Festival",
+  "location": "Waynesville",
+  "state": "OH",
+  "startDate": "2024-08-31",
+  "endDate": "2024-10-27",
+  "description": "One of the longest-running Renaissance festivals in the Midwest, the Ohio Renaissance Festival brings a 30-acre permanent village to life with nine themed weekends of jousting, artisans, and period entertainment.",
+  "coordinates": {
+    "lat": 39.5106,
+    "lng": -84.0880
+  },
+  "booth": "2017",
+  "year": 2024
+}

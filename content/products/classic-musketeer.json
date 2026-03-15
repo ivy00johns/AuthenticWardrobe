@@ -1,0 +1,18 @@
+{
+  "slug": "classic-musketeer",
+  "name": "Classic Musketeer (Louis XIII)",
+  "price": 295,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "The Musketeer first came to fame under King Louis XIII of France, inspiring Alexandre Dumas' legendary novels. True to their name, Musketeers were excellent shots — but when ranks were overrun and combat turned hand to hand, survival depended equally on swordsmanship.\n\nToday, those who don the raiment of the Musketeer invoke an image of the finest qualities in all men: gallant, brave, chivalrous, and debonaire. Outfit includes tabard and shirt.",
+  "shortDescription": "Louis XIII-era Musketeer tabard and shirt — the classic ensemble that inspired The Three Musketeers.",
+  "images": [{ "src": "/images/products/classic-musketeer.jpg", "alt": "Classic Musketeer - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Blue", "Black", "Red", "Cream"],
+    "liningColors": ["Cream", "Gold", "Silver"],
+    "embroideryColors": ["Gold", "Silver"],
+    "crests": ["eagle", "double-eagle", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

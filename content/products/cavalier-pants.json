@@ -1,0 +1,23 @@
+{
+  "slug": "cavalier-pants",
+  "name": "Cavalier Pants",
+  "price": 125,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "The Cavalier Pants capture the bold silhouette of 17th-century fashion with their wide-leg cut and period-appropriate construction that pairs naturally with boots and doublets. Each pair is hand-sewn in our Michigan workshop from durable twill fabric, ensuring both historical authenticity and modern-day comfort. Backed by our lifetime guarantee, these trousers are a wardrobe essential for any musketeer, cavalier, or swashbuckler.",
+  "shortDescription": "Wide-leg period trousers, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/cavalier-pants.jpg",
+      "alt": "Cavalier Pants - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": [],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

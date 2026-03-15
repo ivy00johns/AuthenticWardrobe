@@ -1,0 +1,15 @@
+{
+  "slug": "georgia-ren",
+  "name": "Georgia Renaissance Festival",
+  "location": "Fairburn",
+  "state": "GA",
+  "startDate": "2024-04-13",
+  "endDate": "2024-06-02",
+  "description": "Set on 32 acres south of Atlanta, the Georgia Renaissance Festival offers eight weekends of jousting, comedy, artisan crafts, and feasting in a fully realized 16th-century English village.",
+  "coordinates": {
+    "lat": 33.5407,
+    "lng": -84.5810
+  },
+  "booth": "J108",
+  "year": 2024
+}

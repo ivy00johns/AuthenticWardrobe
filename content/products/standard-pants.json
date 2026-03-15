@@ -1,0 +1,23 @@
+{
+  "slug": "standard-pants",
+  "name": "Standard Pants",
+  "price": 95,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "Our Standard Pants are the versatile foundation of any period wardrobe, cut from quality twill in a timeless silhouette that works across Renaissance, medieval, and Golden Age ensembles. Hand-sewn in our USA workshop with reinforced seams and a comfortable fit, these trousers are designed to be worn hard and last forever. Backed by our lifetime guarantee, they are the reliable workhorse your historical closet needs.",
+  "shortDescription": "Versatile period trousers, handmade in the USA with a lifetime guarantee.",
+  "images": [
+    {
+      "src": "/images/products/standard-pants.jpg",
+      "alt": "Standard Pants - Authentic Wardrobe"
+    }
+  ],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Forest Green", "Burgundy", "Brown", "Cream", "Royal Blue", "Charcoal"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy", "Royal Blue", "Silver"],
+    "embroideryColors": [],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

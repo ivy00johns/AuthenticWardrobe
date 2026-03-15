@@ -1,0 +1,200 @@
+---
+const navLinks = [
+  { href: "/", label: "Home" },
+  { href: "/shop", label: "Shop" },
+  { href: "/festivals", label: "Festivals" },
+  { href: "/about", label: "About" },
+  { href: "/custom-orders", label: "Custom Orders" },
+  { href: "/guide", label: "Guide" },
+];
+
+const currentPath = Astro.url.pathname;
+---
+
+<header
+  id="site-header"
+  class="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+>
+  <a
+    href="#main-content"
+    class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 btn-gold focus:block"
+  >
+    Skip to content
+  </a>
+
+  <nav
+    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20"
+    aria-label="Main navigation"
+  >
+    <!-- Logo -->
+    <a href="/" class="flex-shrink-0 font-heading text-2xl font-bold text-gold tracking-wide">
+      Authentic Wardrobe
+    </a>
+
+    <!-- Desktop Navigation -->
+    <ul class="hidden lg:flex items-center space-x-8" role="list">
+      {navLinks.map(({ href, label }) => (
+        <li>
+          <a
+            href={href}
+            class:list={[
+              "nav-link relative py-2 text-sm font-body font-medium uppercase tracking-widest transition-colors duration-300",
+              currentPath === href || (href !== "/" && currentPath.startsWith(href))
+                ? "text-gold"
+                : "text-cream/80 hover:text-gold",
+            ]}
+            aria-current={currentPath === href ? "page" : undefined}
+          >
+            {label}
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <!-- Mobile Menu Button -->
+    <button
+      id="mobile-menu-btn"
+      class="lg:hidden text-cream p-2"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+      aria-label="Open navigation menu"
+    >
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path id="hamburger-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div
+    id="mobile-menu"
+    class="fixed inset-0 z-40 hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Navigation menu"
+  >
+    <!-- Backdrop -->
+    <div id="mobile-backdrop" class="absolute inset-0 bg-black/60"></div>
+
+    <!-- Slide-out panel -->
+    <div
+      id="mobile-panel"
+      class="absolute top-0 right-0 h-full w-72 bg-charcoal shadow-2xl transform translate-x-full transition-transform duration-300 ease-out"
+    >
+      <div class="flex items-center justify-between p-6 border-b border-gold/20">
+        <span class="font-heading text-xl text-gold">Menu</span>
+        <button
+          id="mobile-close-btn"
+          class="text-cream/80 hover:text-gold p-2"
+          aria-label="Close navigation menu"
+        >
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <ul class="p-6 space-y-1" role="list">
+        {navLinks.map(({ href, label }) => (
+          <li>
+            <a
+              href={href}
+              class:list={[
+                "block py-3 px-4 font-body text-base uppercase tracking-wider transition-colors duration-200 rounded",
+                currentPath === href || (href !== "/" && currentPath.startsWith(href))
+                  ? "text-gold bg-gold/10"
+                  : "text-cream/80 hover:text-gold hover:bg-gold/5",
+              ]}
+              aria-current={currentPath === href ? "page" : undefined}
+            >
+              {label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</header>
+
+<style>
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--color-gold);
+    transition: width 0.3s ease;
+  }
+
+  .nav-link:hover::after,
+  .nav-link[aria-current="page"]::after {
+    width: 100%;
+  }
+
+  #site-header {
+    background-color: rgba(26, 26, 46, 0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+</style>
+
+<script>
+  const menuBtn = document.getElementById("mobile-menu-btn");
+  const closeBtn = document.getElementById("mobile-close-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+  const mobilePanel = document.getElementById("mobile-panel");
+  const mobileBackdrop = document.getElementById("mobile-backdrop");
+
+  function openMenu() {
+    mobileMenu?.classList.remove("hidden");
+    requestAnimationFrame(() => {
+      mobilePanel?.classList.remove("translate-x-full");
+    });
+    menuBtn?.setAttribute("aria-expanded", "true");
+    document.body.style.overflow = "hidden";
+
+    // Focus trap: focus the close button
+    closeBtn?.focus();
+  }
+
+  function closeMenu() {
+    mobilePanel?.classList.add("translate-x-full");
+    menuBtn?.setAttribute("aria-expanded", "false");
+    document.body.style.overflow = "";
+    setTimeout(() => {
+      mobileMenu?.classList.add("hidden");
+    }, 300);
+    menuBtn?.focus();
+  }
+
+  menuBtn?.addEventListener("click", openMenu);
+  closeBtn?.addEventListener("click", closeMenu);
+  mobileBackdrop?.addEventListener("click", closeMenu);
+
+  // Close on Escape
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !mobileMenu?.classList.contains("hidden")) {
+      closeMenu();
+    }
+  });
+
+  // Focus trap inside mobile menu
+  mobileMenu?.addEventListener("keydown", (e) => {
+    if (e.key !== "Tab") return;
+    const focusable = mobileMenu.querySelectorAll<HTMLElement>(
+      'a[href], button:not([disabled])'
+    );
+    if (focusable.length === 0) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  });
+</script>

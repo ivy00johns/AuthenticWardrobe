@@ -1,0 +1,18 @@
+{
+  "slug": "the-jerard",
+  "name": "The Jerard",
+  "price": 285,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "This handsome velvet doublet features beautiful panels of embroidery — from the most reserved to the very elaborate — depending on your taste. Presently available in three different embroidery panels to choose from. Can include a matching fencing cloak for only $80 more.",
+  "shortDescription": "Velvet doublet with embroidery panels from reserved to elaborate. Optional matching fencing cloak +$80.",
+  "images": [{ "src": "/images/products/the-jerard.jpg", "alt": "The Jerard - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Navy", "Burgundy", "Forest Green", "Royal Blue"],
+    "liningColors": ["Cream", "Gold", "Silver", "Burgundy"],
+    "embroideryColors": ["Gold", "Silver", "Burgundy", "Forest Green"],
+    "crests": ["none", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

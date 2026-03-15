@@ -1,0 +1,140 @@
+/* === Tailwind v4 === */
+@import "tailwindcss";
+
+/* === Font Imports === */
+@import "@fontsource/cormorant-garamond/400.css";
+@import "@fontsource/cormorant-garamond/600.css";
+@import "@fontsource/cormorant-garamond/700.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+
+/* === Tailwind v4 Theme === */
+@theme {
+  --color-charcoal: #1a1a2e;
+  --color-gold: #d4a843;
+  --color-cream: #f5f0e8;
+  --color-burgundy: #722F37;
+  --color-white: #ffffff;
+  --color-text: #2d2d2d;
+  --color-text-light: #6b6b6b;
+
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* === Base Styles === */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-text);
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    line-height: 1.2;
+    font-weight: 600;
+  }
+
+  ::selection {
+    background-color: var(--color-gold);
+    color: var(--color-charcoal);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+/* === Component Styles === */
+@layer components {
+  /* Ornamental divider: gold line with diamond in center */
+  .ornamental-divider {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .ornamental-divider::before,
+  .ornamental-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background-color: var(--color-gold);
+  }
+
+  .ornamental-divider::before {
+    margin-right: 1rem;
+  }
+
+  .ornamental-divider::after {
+    margin-left: 1rem;
+  }
+
+  .ornamental-divider-diamond {
+    width: 0.75rem;
+    height: 0.75rem;
+    transform: rotate(45deg);
+    flex-shrink: 0;
+    background-color: var(--color-gold);
+  }
+
+  /* Simple gold rule */
+  .gold-rule {
+    height: 1px;
+    width: 6rem;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: var(--color-gold);
+  }
+
+  /* Button styles */
+  .btn-gold {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    font-family: var(--font-body);
+    font-weight: 600;
+    color: var(--color-charcoal);
+    background-color: var(--color-gold);
+    letter-spacing: 0.05em;
+    transition: all 0.3s ease;
+  }
+
+  .btn-gold:hover {
+    background-color: #e0b64e;
+    box-shadow: 0 0 20px rgba(212, 168, 67, 0.3), 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  }
+
+  .btn-outline-gold {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    font-family: var(--font-body);
+    font-weight: 600;
+    border: 2px solid var(--color-gold);
+    color: var(--color-gold);
+    transition: all 0.3s ease;
+  }
+
+  .btn-outline-gold:hover {
+    background-color: var(--color-gold);
+    color: var(--color-charcoal);
+  }
+}

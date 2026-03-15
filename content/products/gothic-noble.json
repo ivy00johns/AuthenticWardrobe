@@ -1,0 +1,18 @@
+{
+  "slug": "gothic-noble",
+  "name": "The Gothic Noble",
+  "price": 375,
+  "currency": "USD",
+  "category": "complete-outfits",
+  "description": "Hailing from a time when the world was untamed and warrior-like Nobles were needed to rule the land. The Gothic Noble was a man among men. This ensemble includes the one-piece tunic and cape, gauntlet gloves, and a leather ring belt.",
+  "shortDescription": "Noble ensemble — one-piece tunic and cape, gauntlet gloves, and leather ring belt.",
+  "images": [{ "src": "/images/products/gothic-noble.jpg", "alt": "The Gothic Noble - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Charcoal", "Navy", "Burgundy", "Forest Green"],
+    "liningColors": ["Black", "Cream", "Gold", "Burgundy"],
+    "embroideryColors": ["Gold", "Silver", "Black"],
+    "crests": ["none", "eagle", "dragon", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

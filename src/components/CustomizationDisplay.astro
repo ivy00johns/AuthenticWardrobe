@@ -1,0 +1,114 @@
+---
+import type { ProductCustomization, CrestOption } from "@lib/types";
+
+interface Props {
+  customization: ProductCustomization;
+}
+
+const { customization } = Astro.props;
+
+const colorMap: Record<string, string> = {
+  black: "#1a1a1a",
+  white: "#f5f5f5",
+  red: "#8b2020",
+  blue: "#1e3a5f",
+  green: "#2d5a27",
+  brown: "#5c3a21",
+  burgundy: "#722F37",
+  gold: "#d4a843",
+  navy: "#1b2a4a",
+  cream: "#f5f0e8",
+  charcoal: "#333333",
+  purple: "#4a1a5e",
+  silver: "#b0b0b0",
+  forest: "#1e4d2b",
+  scarlet: "#b22222",
+  tan: "#c2a878",
+};
+
+const crestLabels: Record<CrestOption, string> = {
+  none: "None",
+  eagle: "Eagle",
+  "double-eagle": "Double Eagle",
+  griffon: "Griffon",
+  dragon: "Dragon",
+  heraldry: "Heraldry",
+  "custom-heraldry": "Custom Heraldry",
+};
+
+const hasTwill = customization.twillColors.length > 0;
+const hasLining = customization.liningColors.length > 0;
+const hasEmbroidery = customization.embroideryColors.length > 0;
+const hasCrests = customization.crests.length > 0 && !(customization.crests.length === 1 && customization.crests[0] === "none");
+---
+
+<div class="space-y-6">
+  <h4 class="font-heading text-lg text-charcoal">Customization Options</h4>
+
+  {hasTwill && (
+    <div>
+      <p class="text-sm font-body font-medium text-text mb-2 uppercase tracking-wider">Twill Colors</p>
+      <div class="flex flex-wrap gap-2">
+        {customization.twillColors.map((color) => (
+          <div class="flex items-center gap-2 px-3 py-1.5 border border-charcoal/10 rounded-sm bg-white">
+            <span
+              class="w-4 h-4 rounded-full border border-charcoal/20 flex-shrink-0"
+              style={`background-color: ${colorMap[color.toLowerCase()] || color}`}
+              aria-hidden="true"
+            ></span>
+            <span class="text-xs font-body text-text capitalize">{color}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  )}
+
+  {hasLining && (
+    <div>
+      <p class="text-sm font-body font-medium text-text mb-2 uppercase tracking-wider">Lining Colors</p>
+      <div class="flex flex-wrap gap-2">
+        {customization.liningColors.map((color) => (
+          <div class="flex items-center gap-2 px-3 py-1.5 border border-charcoal/10 rounded-sm bg-white">
+            <span
+              class="w-4 h-4 rounded-full border border-charcoal/20 flex-shrink-0"
+              style={`background-color: ${colorMap[color.toLowerCase()] || color}`}
+              aria-hidden="true"
+            ></span>
+            <span class="text-xs font-body text-text capitalize">{color}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  )}
+
+  {hasEmbroidery && (
+    <div>
+      <p class="text-sm font-body font-medium text-text mb-2 uppercase tracking-wider">Embroidery Colors</p>
+      <div class="flex flex-wrap gap-2">
+        {customization.embroideryColors.map((color) => (
+          <div class="flex items-center gap-2 px-3 py-1.5 border border-charcoal/10 rounded-sm bg-white">
+            <span
+              class="w-4 h-4 rounded-full border border-charcoal/20 flex-shrink-0"
+              style={`background-color: ${colorMap[color.toLowerCase()] || color}`}
+              aria-hidden="true"
+            ></span>
+            <span class="text-xs font-body text-text capitalize">{color}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  )}
+
+  {hasCrests && (
+    <div>
+      <p class="text-sm font-body font-medium text-text mb-2 uppercase tracking-wider">Crest Options</p>
+      <div class="flex flex-wrap gap-2">
+        {customization.crests.filter(c => c !== "none").map((crest) => (
+          <span class="px-4 py-1.5 text-xs font-body font-medium uppercase tracking-wider border border-gold/40 text-charcoal bg-gold/5 hover:border-gold transition-colors duration-200">
+            {crestLabels[crest] || crest}
+          </span>
+        ))}
+      </div>
+    </div>
+  )}
+</div>

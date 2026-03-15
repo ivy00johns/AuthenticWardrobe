@@ -1,0 +1,18 @@
+{
+  "slug": "dark-age-noble",
+  "name": "The Dark-Age Noble",
+  "price": 400,
+  "currency": "USD",
+  "category": "complete-outfits",
+  "description": "A complete ensemble including tunic, throw tabard, mantle, cloak, and matching cloth gloves. All you need are dark pants and boots and you are set. This outfit is suitable for fighting or just hanging about at the tavern awaiting your next adventure. Available in a range of colors — contact us with your preference.",
+  "shortDescription": "5-piece dark age ensemble — tunic, tabard, mantle, cloak, and gloves.",
+  "images": [{ "src": "/images/products/dark-age-noble.jpg", "alt": "The Dark-Age Noble - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["Black", "Brown", "Navy", "Forest Green", "Charcoal", "Burgundy"],
+    "liningColors": ["Black", "Cream", "Brown"],
+    "embroideryColors": ["Gold", "Silver"],
+    "crests": ["none", "eagle", "heraldry", "custom-heraldry"]
+  },
+  "featured": false,
+  "inStock": true
+}

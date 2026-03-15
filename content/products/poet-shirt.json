@@ -1,0 +1,18 @@
+{
+  "slug": "poet-shirt",
+  "name": "Poet Shirt",
+  "price": 85,
+  "currency": "USD",
+  "category": "musketeer",
+  "description": "A favorite of Authentic Wardrobe. A gathered shirt with peak collar, yoke, and our unique forearm cuff design with grommets and lacing at the wrist and neck. The classic period shirt for any Renaissance wardrobe.",
+  "shortDescription": "Gathered shirt with peak collar and signature laced forearm cuffs. An Authentic Wardrobe favorite.",
+  "images": [{ "src": "/images/products/poet-shirt.jpg", "alt": "Poet Shirt - Authentic Wardrobe" }],
+  "customization": {
+    "twillColors": ["White", "Cream", "Black", "Navy", "Forest Green", "Burgundy"],
+    "liningColors": [],
+    "embroideryColors": [],
+    "crests": []
+  },
+  "featured": false,
+  "inStock": true
+}

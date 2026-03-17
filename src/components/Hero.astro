@@ -5,6 +5,7 @@ interface Props {
   ctaText?: string;
   ctaLink?: string;
   backgroundClass?: string;
+  backgroundImage?: string;
 }
 
 const {
@@ -13,6 +14,7 @@ const {
   ctaText,
   ctaLink = "/shop",
   backgroundClass = "bg-charcoal",
+  backgroundImage,
 } = Astro.props;
 ---
 
@@ -23,6 +25,16 @@ const {
   ]}
   aria-label={title}
 >
+  <!-- Background image -->
+  {backgroundImage && (
+    <img
+      src={backgroundImage}
+      alt=""
+      class="absolute inset-0 w-full h-full object-cover"
+      loading="eager"
+    />
+  )}
+
   <!-- Gradient overlay -->
   <div class="absolute inset-0 bg-gradient-to-b from-charcoal/90 via-charcoal/60 to-charcoal/90 z-10"></div>
 
